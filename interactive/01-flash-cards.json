@@ -1,0 +1,92 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: first ideas",
+ "cards": [
+  {
+   "front": "How can one threshold cell be an OR gate or an AND gate?",
+   "back": "Set the threshold at 2. With two synapses for each input, one active input is enough: OR. With one synapse for each, both must be active: AND.",
+   "hint": "Ideas",
+   "picture": "../visuals/01-lesson-cell-gates.svg",
+   "source": "https://archive.org/stream/a-logical-calculus-of-ideas-immanent-in-nervous-activity/A%20Logical%20Calculus%20of%20Ideas%20Immanent%20in%20Nervous%20Activity_djvu.txt"
+  },
+  {
+   "front": "How could a net with fixed wiring remember anything?",
+   "back": "By a loop: a pulse keeps circulating. Rosenblatt pointed out the weakness, that the memory is lost once all activity stops.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/DTIC_AD0256582/DTIC_AD0256582_djvu.txt"
+  },
+  {
+   "front": "What did Turing say about the teacher of a learning machine?",
+   "back": "That the teacher will often not know what goes on inside it.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/MIND--COMPUTING-MACHINERY-AND-INTELLIGENCE/MIND_djvu.txt"
+  },
+  {
+   "front": "How large a store did Turing ask for, next to the Manchester computer of his day?",
+   "back": "About 10⁹ bits, which is 125 MB. The Manchester computer held about 165,000 bits, so he asked for roughly 6,000 times as much.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/MIND--COMPUTING-MACHINERY-AND-INTELLIGENCE/MIND_djvu.txt"
+  },
+  {
+   "front": "Why did Samuel fix the weight for being ahead in pieces?",
+   "back": "A formula that gives every position the same score agrees with itself and is useless. One fixed weight guards against that, though it was not a full cure.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/rlbook2018/RLbook2018_djvu.txt"
+  },
+  {
+   "front": "What did the Mark I learn, by Rosenblatt’s own account?",
+   "back": "All 26 block letters in a fixed position, after seeing each one fifteen times. That was about as much as it could hold.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/DTIC_AD0256582/DTIC_AD0256582_djvu.txt"
+  },
+  {
+   "front": "What happened when the Mark I had to learn two typefaces at once?",
+   "back": "It failed. The best result was about 85 percent.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/DTIC_AD0256582/DTIC_AD0256582_djvu.txt"
+  },
+  {
+   "front": "Why can a single layer of weights on A and B not do exclusive-or?",
+   "back": "With weights a for A, b for B and c for a unit that is always on, a + b + 2c would have to be above 0 and below 0 at once.",
+   "hint": "Ideas",
+   "picture": "../visuals/01-lesson-exclusive-or.svg",
+   "source": "https://archive.org/stream/DTIC_ADA078863/DTIC_ADA078863_djvu.txt"
+  },
+  {
+   "front": "How does a serial machine find out if the number of dark points is odd?",
+   "back": "It scans the points one by one. Besides its place in the scan it needs, in a sense, a single bit.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/DTIC_ADA078863/DTIC_ADA078863_djvu.txt"
+  },
+  {
+   "front": "Did the book of 1969 stop the research?",
+   "back": "Sources disagree. The usual account says it cooled interest. The authors said progress had almost stopped before it. Jürgen Schmidhuber says work went on, above all outside the English-speaking world.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/pdf/2212.11279"
+  },
+  {
+   "front": "Threshold",
+   "back": "The level that a sum of inputs must reach or pass before a unit fires.",
+   "hint": "Words",
+   "source": "https://archive.org/stream/a-logical-calculus-of-ideas-immanent-in-nervous-activity/A%20Logical%20Calculus%20of%20Ideas%20Immanent%20in%20Nervous%20Activity_djvu.txt"
+  },
+  {
+   "front": "A-unit",
+   "back": "A unit in the middle of a perceptron. It adds up the sensors wired to it and sends a pulse if the sum passes its threshold. Its wiring is fixed.",
+   "hint": "Words",
+   "source": "https://patents.google.com/patent/US3287649A/en"
+  },
+  {
+   "front": "Weight",
+   "back": "A number that a signal is multiplied by before it is added. In a perceptron, only the last set of weights learns.",
+   "hint": "Words",
+   "source": "https://patents.google.com/patent/US3287649A/en"
+  },
+  {
+   "front": "Order of a question",
+   "back": "The smallest limit on the points that any one unit may look at with which a perceptron can still answer the question. Exclusive-or has order 2.",
+   "hint": "Words",
+   "source": "https://archive.org/stream/DTIC_ADA078863/DTIC_ADA078863_djvu.txt"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself",
+ "questions": [
+  {
+   "question": "A model gets 70% of 500 questions right. Its rival gets 72% of 500 other questions of the same kind. What is shown?",
+   "choices": [
+    "The rival is better",
+    "Not enough to call either one better",
+    "The test has leaked"
+   ],
+   "answer": "Not enough to call either one better",
+   "why": "By chance alone, the 95% margin is about ±4 points. These numbers are invented. A second trap is real: on a new ImageNet test, accuracy fell by 11 to 14 points.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1902.10811"
+  },
+  {
+   "question": "Why did a string filter miss the test questions in the experiment of 2023?",
+   "choices": [
+    "They had been reworded",
+    "They were in another language",
+    "They were too short"
+   ],
+   "answer": "They had been reworded",
+   "why": "The filter looks for the same words in a row. Rewording changes the words and keeps the question.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2311.04850"
+  },
+  {
+   "question": "Which rule for scoring would stop rewarding a blind guess?",
+   "choices": [
+    "One point for every answer given",
+    "No points for “I don’t know”",
+    "A stated penalty for wrong answers"
+   ],
+   "answer": "A stated penalty for wrong answers",
+   "why": "The authors from OpenAI and Georgia Tech propose this. In the example of this lesson, it turns the lead around.",
+   "source": "https://arxiv.org/pdf/2509.04664"
+  },
+  {
+   "question": "Why can one average hide bias?",
+   "choices": [
+    "It is always too high",
+    "A large gap between groups disappears in it",
+    "It counts each person twice"
+   ],
+   "answer": "A large gap between groups disappears in it",
+   "why": "In the study of 2018, programs were wrong in at most 0.8% of cases for lighter-skinned men and in up to about 35% for darker-skinned women.",
+   "source": "https://arxiv.org/pdf/1908.06165"
+  },
+  {
+   "question": "What makes indirect prompt injection possible?",
+   "choices": [
+    "Orders and data reach the model in one stream",
+    "The attacker knows your password",
+    "The model runs on a shared computer"
+   ],
+   "answer": "Orders and data reach the model in one stream",
+   "why": "The line between data and instructions is blurred. The attacker only needs to place text where the model will read it.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2302.12173"
+  },
+  {
+   "question": "What did the contest with 272,000 attempts find?",
+   "choices": [
+    "The best model stopped every attack",
+    "Only older models fell",
+    "Every model fell at least once"
+   ],
+   "answer": "Every model fell at least once",
+   "why": "The rate per attempt ran from 0.5% for Claude Opus 4.5 to 8.5% for Gemini 2.5 Pro. The two were not tested alike: Claude Opus 4.5, like most of the models, ran with thinking switched off, and Gemini 2.5 Pro did not.",
+   "source": "https://arxiv.org/html/2603.15714v1"
+  },
+  {
+   "question": "What does the figure of 63 GW for a billion people with agents mostly rest on?",
+   "choices": [
+    "A measurement by the IEA",
+    "A single estimate for an agent’s task",
+    "Google’s median for one prompt"
+   ],
+   "answer": "A single estimate for an agent’s task",
+   "why": "Ten agent tasks of 150 Wh outweigh twenty short answers of 0.34 Wh. The authors call the sum an illustration, not a forecast.",
+   "source": "https://arxiv.org/html/2610.39846v1"
+  },
+  {
+   "question": "From when do the EU’s duties for high-risk uses on its list apply, as of December 2026?",
+   "choices": [
+    "August 2, 2026",
+    "December 2, 2027",
+    "August 2, 2028"
+   ],
+   "answer": "December 2, 2027",
+   "why": "The first plan was August 2, 2026. The date of 2028 is for AI in certain products. These dates come through IBM and a university survey, not from the law itself. They have moved once and may move again.",
+   "source": "https://www.ibm.com/think/topics/ai-act-timeline-implementation"
+  }
+ ]
+}

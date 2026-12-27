@@ -1,0 +1,119 @@
+{
+ "kind": "flow",
+ "title": "Which duty of the EU’s AI Act applies to whom, as IBM and a university survey report it",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Does the Act reach you?",
+   "text": "It also covers a company outside the EU that sells its system there, or whose output is used there. If it reaches you, go on.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Is the use banned?",
+   "text": "Social scoring is one example. Since December 2, 2026, so is AI that makes child-abuse material, or realistic intimate or sexual images of an identifiable person without consent.",
+   "next": [
+    {
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "to": "d",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Not allowed",
+   "text": "The first bans have applied since February 2, 2025, and the newest since December 2, 2026. A provider breaks the newest ones if that is the purpose, or if it is foreseeable and safeguards are missing."
+  },
+  {
+   "id": "d",
+   "title": "What is your role?",
+   "text": "A provider develops a system or model, or has it developed, and offers it under its own name. A deployer uses one.",
+   "next": [
+    {
+     "to": "e",
+     "label": "Deployer"
+    },
+    {
+     "to": "f",
+     "label": "Provider"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Read the Act itself",
+   "text": "The section behind this lesson names no separate duties for deployers. That does not mean that there are none."
+  },
+  {
+   "id": "f",
+   "title": "What do you offer?",
+   "text": "Follow every branch that fits. If none fits, this chart names no duty for you.",
+   "next": [
+    {
+     "to": "g",
+     "label": "A general-purpose model"
+    },
+    {
+     "to": "h",
+     "label": "A chatbot or generator"
+    },
+    {
+     "to": "i",
+     "label": "A use on the high-risk list"
+    },
+    {
+     "to": "l",
+     "label": "AI in a listed product"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Documents, copyright, summary",
+   "text": "Since August 2, 2025; older models by August 2, 2027. Above 10²⁵ operations of training, a model is presumed to pose a systemic risk. That adds duties, such as reporting serious incidents. The Commission can also name other models."
+  },
+  {
+   "id": "h",
+   "title": "Tell people, and mark the output",
+   "text": "Since August 2, 2026. A chatbot says that it is AI, unless that is obvious. Generated text, images and some other content carry a mark that machines can read. For generators already on the market before August 2, 2026, the marking duty began on December 2, 2026, except for standard editing tools."
+  },
+  {
+   "id": "i",
+   "title": "Is this use exempt?",
+   "text": "It must pose no significant threat, meet one of the Act’s criteria and not profile people. All three are needed.",
+   "next": [
+    {
+     "to": "j",
+     "label": "Yes"
+    },
+    {
+     "to": "k",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "Put the reasons on record",
+   "text": "The provider must document why the use is exempt."
+  },
+  {
+   "id": "k",
+   "title": "High-risk duties from December 2, 2027",
+   "text": "Manage the risks over the whole life of the system, record events automatically, and let people oversee it."
+  },
+  {
+   "id": "l",
+   "title": "High-risk duties from August 2, 2028",
+   "text": "For a safety part of a listed product, or AI that is itself such a product, if the product needs a check by a third party. The Commission may limit some duties where other law protects at least equally well. Machinery follows a route of its own, with AI rules also due by this date, though another IBM page counts it here."
+  }
+ ]
+}

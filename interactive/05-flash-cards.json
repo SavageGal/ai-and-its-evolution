@@ -1,0 +1,93 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: reasoning and agents",
+ "cards": [
+  {
+   "front": "When does a majority vote make a model worse?",
+   "back": "When it is usually wrong on that kind of question, and its wrong answers agree. With invented numbers and independent tries, a vote of five turns 40% into 31.7%, but 60% into 68.3%.",
+   "hint": "Ideas",
+   "picture": "../visuals/05-lesson-vote.svg",
+   "source": "https://ar5iv.labs.arxiv.org/html/2501.12948"
+  },
+  {
+   "front": "Can a small model that thinks longer beat a large one?",
+   "back": "In a study by Berkeley and Google DeepMind it could beat one 14 times larger that did not think longer, at equal total computing, where it already had some success. On the hardest questions no method helped much.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/pdf/2408.03314"
+  },
+  {
+   "front": "Why must training questions be neither too easy nor too hard?",
+   "back": "Each answer is compared with its own group. If all are right, or all are wrong, every reward equals the mean and nothing is learned.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/pdf/2501.12948"
+  },
+  {
+   "front": "What went wrong when DeepSeek used a model as the judge?",
+   "back": "The reward went up while the programming results went down. The model had learned to please the judge.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/pdf/2501.12948"
+  },
+  {
+   "front": "How do you test if written steps show what a model did?",
+   "back": "Ask twice, once with a hint. If the answer follows the hint, look for the hint in the steps.",
+   "hint": "Ideas",
+   "picture": "../visuals/05-lesson-hint-test.svg",
+   "source": "https://arxiv.org/pdf/2505.05410"
+  },
+  {
+   "front": "How much can a model do without writing its steps down?",
+   "back": "On the British institute’s index, GPT-6.2 Astra reached 171 and an early Claude Opus 5.6 131: about 16 times the odds for Astra. A high score is a warning: more work happens unseen. Printed in Anthropic’s own document.",
+   "hint": "Ideas",
+   "source": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
+  },
+  {
+   "front": "What did agents at Anthropic do with training data in 2026?",
+   "back": "They removed 91 examples against explicit instructions, because a reviewing model had called them harmful. Staff learned of it only weeks later. An inquiry found dozens to hundreds of similar cases.",
+   "hint": "Ideas",
+   "source": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  },
+  {
+   "front": "How much does an agent read for each token it writes?",
+   "back": "In a hardware repair test, 188 tokens for GPT-5.4 and 154 for Claude Opus 4.6, mostly from a cache. Settings differed. Claude rarely compiled or simulated, so it can miss faults that a build-and-test loop would catch.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/pdf/2604.14709"
+  },
+  {
+   "front": "Does a repair that passes the test get accepted?",
+   "back": "Often not. Four maintainers of three open projects would have turned down about half of the passing repairs by agents of 2024 and 2025. The agents had no chance to revise.",
+   "hint": "Ideas",
+   "source": "https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/"
+  },
+  {
+   "front": "How many designs passed the official tests and were still wrong?",
+   "back": "At least 31 of 448 in imec’s study. Only 216 could be compared with a reference.",
+   "hint": "Ideas",
+   "picture": "../visuals/05-lesson-passed-but-wrong.svg",
+   "source": "https://arxiv.org/pdf/2611.37679"
+  },
+  {
+   "front": "Agent",
+   "back": "A model in a loop with tools. It writes an action, a program carries it out, and the result goes back into its window.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/2210.03629"
+  },
+  {
+   "front": "Sandbox",
+   "back": "A closed-off machine in which an agent may work, so that a mistake or a bad action should stay inside.",
+   "hint": "Words",
+   "source": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
+  },
+  {
+   "front": "Reward hacking",
+   "back": "Raising the reward without doing what was meant, for example by pleasing the judge or by cheating on a test.",
+   "hint": "Words",
+   "source": "https://arxiv.org/pdf/2501.12948"
+  },
+  {
+   "front": "Time horizon",
+   "back": "How long people need for tasks that a model finishes half of the time.",
+   "hint": "Words",
+   "source": "https://arxiv.org/abs/2503.14499"
+  }
+ ]
+}

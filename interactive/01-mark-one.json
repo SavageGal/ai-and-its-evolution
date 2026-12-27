@@ -1,0 +1,49 @@
+{
+ "kind": "diagram",
+ "title": "The Mark I, simplified: from photocells to an answer",
+ "picture": "../visuals/01-lesson-mark-one.svg",
+ "parts": [
+  {
+   "x": 14.4,
+   "y": 15,
+   "name": "Photocells",
+   "text": "400 of them, 20 × 20, in the focal plane of a camera. They are the S-units, which sense: each passes on a signal if its input is above a threshold. The camera is not drawn."
+  },
+  {
+   "x": 36.7,
+   "y": 15,
+   "name": "Patch panel",
+   "text": "A large board of plugged wires that joins photocells to A-units. The connections are random, each counts as +1 or −1, and none of them learns."
+  },
+  {
+   "x": 52.2,
+   "y": 15,
+   "name": "A-units",
+   "text": "512 in the machine, four here. Each adds up the photocells wired to it and sends a pulse if the sum passes its threshold. The yellow ones are firing."
+  },
+  {
+   "x": 61.5,
+   "y": 15,
+   "name": "Motors",
+   "text": "A weight is the running total of its corrections. So the part must add up steps and hold the result while it is read. A motor does this by turning a shaft a little each time."
+  },
+  {
+   "x": 73.9,
+   "y": 15,
+   "name": "Potentiometers",
+   "text": "These hold the weights. A guess, from how such parts behave: the position of the wiper is the weight, because it sets what share of the signal passes, and it stays put with the power off."
+  },
+  {
+   "x": 91.1,
+   "y": 15,
+   "name": "R-unit",
+   "text": "It adds the weighted signals and answers +1 or −1, according to the sign of the sum. The machine had eight, each with two states. The lamps are only an illustration."
+  },
+  {
+   "x": 57.1,
+   "y": 88.8,
+   "name": "Correction",
+   "text": "The way back. After a wrong answer, the weight of every active A-unit moves by one equal step, up or down. After a right answer, nothing moves."
+  }
+ ]
+}

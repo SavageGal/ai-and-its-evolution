@@ -1,0 +1,92 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: rules and winters",
+ "cards": [
+  {
+   "front": "Combinatorial explosion",
+   "back": "The growth that comes from multiplying choices. With 30 moves for each side, one move each gives 30 × 30 = 900 possibilities.",
+   "hint": "Words",
+   "picture": "../visuals/02-lesson-search-tree.svg",
+   "source": "https://archive.computerhistory.org/projects/chess/related_materials/text/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon.062303002.pdf"
+  },
+  {
+   "front": "Heuristic",
+   "back": "A rule of thumb for which branch to try first.",
+   "hint": "Words",
+   "source": "https://archive.org/stream/DTIC_ADA125318/DTIC_ADA125318_djvu.txt"
+  },
+  {
+   "front": "State and operator",
+   "back": "A state describes how things stand now. An operator turns one state into another. In chess, a position is a state and a legal move is an operator.",
+   "hint": "Words",
+   "source": "https://archive.org/stream/bitsavers_randiplP15roblemSolvingProgramFeb59_1757450/P-1584_Report_On_A_General_Problem-Solving_Program_Feb59_djvu.txt"
+  },
+  {
+   "front": "What are the three parts of an expert system?",
+   "back": "Rule memory holds the rules, working memory holds the facts of the present case, and the interpreter joins the two.",
+   "hint": "Ideas",
+   "picture": "../visuals/02-lesson-first-round.svg",
+   "source": "https://archive.org/stream/DTIC_ADA106558/DTIC_ADA106558_djvu.txt"
+  },
+  {
+   "front": "Two rules fit at the same time. What does OPS5 prefer?",
+   "back": "The rule that fits the most recent facts, and the rule with narrower conditions. It never runs the same rule twice on the same data.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/DTIC_ADA106558/DTIC_ADA106558_djvu.txt"
+  },
+  {
+   "front": "Forward or backward: R1 and MYCIN",
+   "back": "R1 worked forward, from facts to a result. MYCIN started from a goal and worked back to the facts it needed.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/DTIC_ADA019641/DTIC_ADA019641_djvu.txt"
+  },
+  {
+   "front": "Why did R1 not need to go back?",
+   "back": "Its conditions held enough knowledge to be right at each step. The one exception was placing modules on one of the buses, where it sometimes tried several orders.",
+   "hint": "Ideas",
+   "source": "https://cdn.aaai.org/AAAI/1980/AAAI80-076.pdf"
+  },
+  {
+   "front": "A MYCIN rule has three conditions joined by “and”, believed at 1.0, 0.8 and 0.6. Its strength is 0.7. What is the result?",
+   "back": "The weakest condition counts: 0.6 × 0.7 = 0.42. The three beliefs are invented. MYCIN’s authors warn that such numbers are not probabilities.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/DTIC_ADA019641/DTIC_ADA019641_djvu.txt"
+  },
+  {
+   "front": "CDR code",
+   "back": "Two bits in each word of the MIT Lisp machine that say where the next cell is. If it simply follows, the list takes half the usual space.",
+   "hint": "Words",
+   "picture": "../visuals/02-lesson-compact-list.svg",
+   "source": "https://archive.org/stream/DTIC_ADA062178/DTIC_ADA062178_djvu.txt"
+  },
+  {
+   "front": "Was the MIT Lisp machine faster than the shared PDP-10?",
+   "back": "In the group’s own tests of 1977, one large program ran about three times as fast. Another, not yet fully adapted, ran at about the same speed. The clocks differed, in the PDP-10’s favor.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/DTIC_ADA062178/DTIC_ADA062178_djvu.txt"
+  },
+  {
+   "front": "How much did R1 save Digital?",
+   "back": "About $18 million a year, by an author named Manuel in 1985, quoted in a US Air Force review. Digital’s own calculation was not found.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/DTIC_ADA175456/DTIC_ADA175456_djvu.txt"
+  },
+  {
+   "front": "What did Japan’s Fifth Generation project reach?",
+   "back": "In March 1992 a machine with 256 processors had just begun test programs. The target had been about 1,000. Whether the project failed is disputed.",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/bitsavers_icotFifthGstems1992Volume1_41406875/Fifth_Generation_Computer_Systems_1992_Volume_1_djvu.txt"
+  },
+  {
+   "front": "How did Deep Blue divide a search twelve half-moves deep?",
+   "back": "Software did the first eight and the chess chips the last four. The chips handled over 99 percent of the positions.",
+   "hint": "Ideas",
+   "source": "https://archive.computerhistory.org/projects/chess/related_materials/text/5-4.IBM's_deep_blue_chess_grandmaster_chips/5-4.IBM's_deep_blue_chess_grandmaster_chips.hsu-fh.1999.IEEE.062303055.sm.pdf"
+  },
+  {
+   "front": "Was the first winter one fall in money everywhere?",
+   "back": "A guess: it was less that than a change in who received money and for what. A review of 2018 speaks against this guess.",
+   "hint": "Ideas"
+  }
+ ]
+}

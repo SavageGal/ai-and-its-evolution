@@ -1,0 +1,81 @@
+{
+ "kind": "timeline",
+ "title": "From sending errors back to playing Go, 1970 to 2017",
+ "events": [
+  {
+   "date": "1970",
+   "title": "The method exists, but not for networks",
+   "text": "Seppo Linnainmaa describes the efficient general method for passing slopes back through a calculation. He does not mention neural networks. Control engineers such as Kelley and Bryson had passed slopes back through multi-stage systems in the 1960s. This is the account of a survey of 2014 by Jürgen Schmidhuber, who warns of bias toward his own group’s work.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1404.7828"
+  },
+  {
+   "date": "1985 to 1986",
+   "title": "Backpropagation becomes known",
+   "text": "David Rumelhart, Geoffrey Hinton and Ronald Williams write in 1985 that no equally strong rule was known for networks with hidden layers, and they present one. Their work of 1986 makes the method popular. It follows a slope downhill, so it can stop in a dip that is not the lowest. On exclusive-or, the authors met this only twice in hundreds of runs.",
+   "source": "https://archive.org/stream/DTIC_ADA164453/DTIC_ADA164453_djvu.txt"
+  },
+  {
+   "date": "From 1987",
+   "title": "Probability replaces rules in translation",
+   "text": "Learning from data did not need neural networks. Frederick Jelinek’s group at IBM had treated speech as a message sent through a noisy channel. Now it applies the same formula to translation: find the English sentence for which “likely English” times “likely to have produced this French” is largest. The training data were 1,778,620 sentence pairs from the Canadian parliament.",
+   "source": "https://aclanthology.org/J09-4004.pdf"
+  },
+  {
+   "date": "1989",
+   "title": "A network reads handwritten digits",
+   "text": "Yann LeCun and colleagues at AT&T Bell Laboratories show what the method can do on real data: 9,298 digits from envelopes that had passed through the post office in Buffalo. One small filter slides over the whole image, so all its positions share the same weights. Training takes about three days on a Sun workstation. The price of a 1% error: the network has to refuse 9% of the handwritten digits.",
+   "picture": "../visuals/03-lesson-sliding-filter.svg",
+   "source": "https://proceedings.neurips.cc/paper/1989/file/53c3bce66e43be4f209556518c2fcb54-Paper.pdf"
+  },
+  {
+   "date": "1991",
+   "title": "A backgammon program learns from its own games",
+   "text": "Gerald Tesauro of IBM trains a network that gives White’s chance of winning. It chooses the moves for both sides by this estimate, and so learns from its own games. The strongest version also used features made by hand. It trained for over a month on a workstation and then lost to Bill Robertie, twice world champion, by 13 games to 18.",
+   "source": "https://proceedings.neurips.cc/paper/1991/file/68ce199ec2c5517597ce0a4d89620f55-Paper.pdf"
+  },
+  {
+   "date": "1991",
+   "title": "A thesis explains why the signal fades or swells",
+   "text": "Sepp Hochreiter analyzes what happens to the error signal on its way back. It usually shrinks or grows exponentially with the number of layers. This account comes from the same survey of 2014. A picture further down shows the shrinking.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1404.7828"
+  },
+  {
+   "date": "1996",
+   "title": "A rival is compared with a network",
+   "text": "A support vector machine separates two classes with the widest possible margin. Two of its developers compare it with a network by LeCun on digits. Their fast version makes 1.1% errors. The network makes 0.9%, with little more than half the arithmetic. They write that their machines are “not in this league yet”, and add that a newer version has reached 0.8%.",
+   "source": "https://proceedings.neurips.cc/paper/1996/file/b495ce63ede0f4efc9eec62cb947c162-Paper.pdf"
+  },
+  {
+   "date": "2010",
+   "title": "A contest with a million pictures",
+   "text": "A yearly contest begins, with 1,000 classes and about 1.2 million training pictures from the ImageNet collection. Paid workers online had confirmed the labels. The first winner uses features designed by hand and a support vector machine. Its top-5 error is 28.2%: for that share of the pictures, the right label is missing from its five best guesses.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1409.0575"
+  },
+  {
+   "date": "2012",
+   "title": "AlexNet wins by a wide margin",
+   "text": "Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton enter a network with 60 million parameters. Its top-5 error, the measure explained under 2010, is 16.4% with the contest’s own data, and 15.3% with extra data. The runner-up makes 26.2%. The limit is memory: each graphics card has 3 GB, so the network is split over two.",
+   "picture": "../visuals/03-lesson-two-cards.svg",
+   "source": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf"
+  },
+  {
+   "date": "2013",
+   "title": "One design plays seven Atari games",
+   "text": "DeepMind joins a convolutional network to learning by reward. The input is the screen and the score. The company reports that one design beat an expert player in three of seven games. In three others, which need plans over a longer time, it was far from human level.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1312.5602"
+  },
+  {
+   "date": "2015",
+   "title": "A bypass, and 152 layers",
+   "text": "Kaiming He and colleagues at Microsoft add the input of a block of layers to its output. A block then only has to learn a correction. Without the bypass, a network of 34 layers did worse than one of 18, even on its training data. With it, the 34 layers did better, and the group trained 152.",
+   "picture": "../visuals/03-lesson-bypass.svg",
+   "source": "https://ar5iv.labs.arxiv.org/html/1512.03385"
+  },
+  {
+   "date": "October 2015 to October 2017",
+   "title": "Go, first with human games, then without",
+   "text": "AlphaGo by DeepMind learns from human games and then plays against itself. It beats the European champion Fan Hui 5–0 in October 2015, and Lee Sedol, winner of 18 world titles, by four games to one in March 2016. AlphaGo Zero, in October 2017, uses no human games. DeepMind says that after three days it beat the version that had beaten Lee by 100 games to 0.",
+   "source": "https://deepmind.google/blog/alphago-zero-starting-from-scratch/"
+  }
+ ]
+}

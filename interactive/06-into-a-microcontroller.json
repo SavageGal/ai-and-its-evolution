@@ -1,0 +1,106 @@
+{
+ "kind": "flow",
+ "title": "Fitting a network into a microcontroller",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Choose a small network",
+   "text": "Typical models have a few hundred kilobytes. Note the limits of the chip: flash, SRAM, and the time allowed for one answer.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Turn weights and activations into 8-bit integers",
+   "text": "A real value is stored as r = S × (q − Z): q is the 8-bit integer, S a scale, and Z the integer that stands for zero. Products are summed in 32 bits. LeNet-5’s 60,000 weights shrink from 240 kB to 60 kB.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Do the weights fit into flash?",
+   "text": "The program needs room there too.",
+   "next": [
+    {
+     "to": "a",
+     "label": "No, choose a smaller one"
+    },
+    {
+     "to": "d",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Leave the weights in flash",
+   "text": "The model file is compiled in as a constant array. It needs no unpacking and no file system.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Plan the SRAM once",
+   "text": "Everything temporary lives in one block, the arena. It is handed out only at start-up. Buffers that are never needed together share the same bytes.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Does the arena fit into SRAM?",
+   "text": "The person detector needed 82 kB of working memory with plain reference code.",
+   "next": [
+    {
+     "to": "a",
+     "label": "No, choose a smaller one"
+    },
+    {
+     "to": "g",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Use routines tuned for the processor",
+   "text": "On a Cortex-M4 at 96 MHz, Arm’s routines cut the person detector from 19 million cycles to 4.86 million. That is 51 ms for each picture.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Is it fast enough?",
+   "text": "Measure on the real chip. The interpreter that steps through the model is not the problem: in the test it cost less than 0.1 percent.",
+   "next": [
+    {
+     "to": "a",
+     "label": "No, choose a smaller one"
+    },
+    {
+     "to": "i",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "The network runs on the chip",
+   "text": "A chip of this kind may have no operating system, no file system and no floating-point hardware."
+  }
+ ]
+}

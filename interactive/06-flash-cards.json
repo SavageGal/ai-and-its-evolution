@@ -1,0 +1,91 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: hardware",
+ "cards": [
+  {
+   "front": "What is a MAC?",
+   "back": "A multiply-accumulate: multiply two numbers and add the product to a running sum. It is the basic component of convolutional and fully connected layers. LeNet-5, a small digit reader, needs about 341,000 for one image.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1703.09039"
+  },
+  {
+   "front": "On a 45 nm process, what costs more: multiplying two 32-bit numbers, or reading 32 bits from DRAM?",
+   "back": "Reading. It takes 640 pJ, and the floating-point multiplication 3.7 pJ. That is about 170 times as much.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1602.01528"
+  },
+  {
+   "front": "How did Intel’s ETANN keep its weights without power?",
+   "back": "On floating gates, as in an EEPROM.",
+   "hint": "Chips",
+   "source": "https://archive.org/stream/DTIC_ADA256621/DTIC_ADA256621_djvu.txt"
+  },
+  {
+   "front": "Why did the neural chips of about 1990 not take over?",
+   "back": "A guess: few buyers were waiting, because the field had turned to other methods. The chips also had to outrun general processors that improved every year without effort from the chips’ designers.",
+   "hint": "Chips"
+  },
+  {
+   "front": "In a graphics chip, how do many small cores work together?",
+   "back": "In groups. In Nvidia’s design one instruction goes to a group of 32 threads, each with its own data. A matrix product fits this well.",
+   "hint": "Chips",
+   "source": "https://www.nvidia.com/content/pdf/fermi_white_papers/nvidiafermicomputearchitecturewhitepaper.pdf"
+  },
+  {
+   "front": "What did the first TPU leave out?",
+   "back": "Caches, prefetching, multithreading and reordering of instructions. Software manages its 28 MiB of on-chip memory. Google says that control takes 2 percent of the die.",
+   "hint": "Chips",
+   "source": "https://arxiv.org/pdf/1704.04760"
+  },
+  {
+   "front": "How many clocks do B vectors need to pass through an N × N systolic array?",
+   "back": "B + 2N − 2. For two vectors and a 2 × 2 array: 4. For 256 vectors and a 256 × 256 array: 766. If batches follow each other directly, one is finished every 256 clocks.",
+   "hint": "Ideas",
+   "source": "https://arxiv.org/pdf/1704.04760"
+  },
+  {
+   "front": "FP16 and BF16 both have 16 bits. What is the difference?",
+   "back": "FP16 has 5 exponent and 10 mantissa bits. BF16 has 8 and 7: the range of FP32, but less precision.",
+   "hint": "Numbers",
+   "picture": "../visuals/06-lesson-number-formats.svg",
+   "source": "https://arxiv.org/html/2609.26829v1"
+  },
+  {
+   "front": "How does NVFP4 make 4 bits cover a wide range?",
+   "back": "Sixteen neighbors share one FP8 scale factor, and the whole tensor has one more in FP32. With the shared FP8 factor, a weight costs 4.5 bits.",
+   "hint": "Numbers",
+   "source": "https://arxiv.org/pdf/2509.25149"
+  },
+  {
+   "front": "What does a roofline show?",
+   "back": "Two ceilings. One is the memory bandwidth times the operations done for each byte. The other is the peak of the arithmetic. The lower one is the limit.",
+   "hint": "Limits",
+   "picture": "../visuals/06-lesson-roofline.svg",
+   "source": "https://arxiv.org/pdf/1704.04760"
+  },
+  {
+   "front": "Why does batching not remove the memory limit altogether?",
+   "back": "One pass over the weights can serve many users. But each conversation has its own KV cache, the store of its earlier results, and that cannot be shared.",
+   "hint": "Limits",
+   "source": "https://ar5iv.labs.arxiv.org/html/2211.05102"
+  },
+  {
+   "front": "Arithmetic, memory bandwidth or links: which grew fastest in server hardware over 20 years?",
+   "back": "Peak arithmetic, by 3.0-fold every two years, one study found. Memory bandwidth grew 1.6-fold and links 1.4-fold.",
+   "hint": "Limits",
+   "source": "https://ar5iv.labs.arxiv.org/html/2403.14123"
+  },
+  {
+   "front": "What is the arena of TensorFlow Lite Micro?",
+   "back": "One block of memory that holds everything temporary. It is handed out only at start-up, and buffers that are never needed together share the same bytes.",
+   "hint": "Small chips",
+   "source": "https://ar5iv.labs.arxiv.org/html/2010.08678"
+  },
+  {
+   "front": "What makes analog computing hard?",
+   "back": "Noise, and cells that differ from one another even when they are set in the same way.",
+   "hint": "Limits",
+   "source": "https://spectrum.ieee.org/analog-ai-chip-architecture"
+  }
+ ]
+}

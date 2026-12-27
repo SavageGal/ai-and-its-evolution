@@ -1,0 +1,79 @@
+{
+ "kind": "timeline",
+ "title": "From looking back to talking back, 2014 to 2025",
+ "events": [
+  {
+   "date": "2014",
+   "title": "A translator looks back",
+   "text": "Dzmitry Bahdanau, KyungHyun Cho and Yoshua Bengio keep one vector for each source word. Before each new word, their program scores all of them and takes a weighted sum. The weights are the attention. The score is 26.75, against 17.82 without attention, on the BLEU scale, where higher is better. The older statistical method still scores higher, with 33.30.",
+   "picture": "../visuals/04-lesson-squeeze.svg",
+   "source": "https://ar5iv.labs.arxiv.org/html/1409.0473"
+  },
+  {
+   "date": "2016",
+   "title": "A voice, one sample at a time",
+   "text": "DeepMind’s WaveNet predicts each sample of sound from the earlier ones. What stood in the way: each sample must wait for the one before. At 16 kHz, one second of sound takes 16,000 passes in a row.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1609.03499"
+  },
+  {
+   "date": "2017",
+   "title": "Attention without the chain",
+   "text": "A team mostly at Google proposes the transformer, which uses attention and no recurrence at all. As far as the authors knew, it was the first of its kind for turning one sequence into another. The base model trains for 12 hours on one machine with eight Nvidia P100 cards. The price: time and memory grow with the square of the text length.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1706.03762"
+  },
+  {
+   "date": "2018",
+   "title": "Two ways to hide a word",
+   "text": "Google’s BERT hides 15% of the tokens at random and looks left and right. OpenAI’s GPT always hides the next token and looks only left. On a set of language tests called GLUE, BERT’s makers report 80.5 for the large BERT, against 72.8 for the first GPT. The large BERT had about three times as many parameters, so size may explain part of the gap.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1810.04805"
+  },
+  {
+   "date": "2020",
+   "title": "Examples instead of training",
+   "text": "OpenAI’s GPT-3 has 175 billion parameters. A few solved examples in the prompt show it the task, and no weight changes. In OpenAI’s tests it adds two-digit numbers without a mistake, but gets only 9 to 10% of five-digit sums right. What stood in the way: memory. The model had to be split within and across its layers.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2005.14165"
+  },
+  {
+   "date": "2020",
+   "title": "The error follows a power law",
+   "text": "An OpenAI team finds a power law for the error in guessing the next token. It falls with more parameters, more text and more computing, each time along a straight line on a log-log plot. With the team’s exponent of about 0.05, ten times the computing cuts the error by about 11%. The team warns that the trend must level off.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2001.08361"
+  },
+  {
+   "date": "2020",
+   "title": "Pictures out of noise",
+   "text": "A network learns to predict the noise in a picture. To make a new one, the program starts with pure noise and removes a little in each of 1,000 steps. The idea comes from a paper of 2015 that borrowed from physics. Until 2020, the later authors said, nobody had shown that it could make good pictures.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2006.11239"
+  },
+  {
+   "date": "2022",
+   "title": "More text for the same computing",
+   "text": "DeepMind trains more than 400 models and finds that parameters and text should grow at the same rate. The rule of 2020 had put more of the growth into parameters. DeepMind’s Chinchilla has a quarter of the parameters of its earlier Gopher, four times the text and the same computing. The company says that it beat both Gopher and GPT-3 across a wide range of tests.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2203.15556"
+  },
+  {
+   "date": "2022",
+   "title": "People rate the answers",
+   "text": "OpenAI publishes the recipe of InstructGPT, which learns from answers that people wrote and from people’s rankings of the model’s own answers. OpenAI’s raters prefer a version with 1.3 billion parameters to the plain GPT-3 with 175 billion. Anthropic describes a similar method in April 2022. It reports a tension between being helpful and being harmless.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2203.02155"
+  },
+  {
+   "date": "November 2022",
+   "title": "A chat window",
+   "text": "OpenAI releases ChatGPT. By its account, ChatGPT was trained much as InstructGPT was, but tuned for conversation. The training text added dialogues in which people had written both sides.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2303.18223"
+  },
+  {
+   "date": "2023",
+   "title": "A report without a size",
+   "text": "OpenAI’s report on GPT-4 says that it is a transformer, trained on public and licensed data and tuned with human feedback. It gives no size, hardware or computing, and names competition and safety as the reasons. The GPT-3 paper had still given the size, the mix of training text and the computing used.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2303.08774"
+  },
+  {
+   "date": "2025",
+   "title": "Open weights, but only an outline of the training text",
+   "text": "OpenAI releases the weights of two models, called gpt-oss. Their card gives the size and the computing, but only an outline of the training text. For the same year, researchers at Stanford and elsewhere score companies on 100 questions about openness. On data, computing and the like, OpenAI, Anthropic and xAI each get at most 3 of 34 points. Mistral and Midjourney get none.",
+   "source": "https://arxiv.org/pdf/2512.10169"
+  }
+ ]
+}

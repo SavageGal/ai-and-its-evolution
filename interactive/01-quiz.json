@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself",
+ "questions": [
+  {
+   "question": "What could the net of McCulloch and Pitts not do by itself?",
+   "choices": [
+    "Compute a logical OR",
+    "Change its own wiring",
+    "Let one input veto a cell"
+   ],
+   "answer": "Change its own wiring",
+   "why": "The paper assumes that the wiring never changes. It showed that such nets can do logic.",
+   "source": "https://archive.org/stream/a-logical-calculus-of-ideas-immanent-in-nervous-activity/A%20Logical%20Calculus%20of%20Ideas%20Immanent%20in%20Nervous%20Activity_djvu.txt"
+  },
+  {
+   "question": "What did Turing propose instead of writing the whole program?",
+   "choices": [
+    "Building a faster processor",
+    "Copying the program of a chess player",
+    "Programming the mind of a child and educating it"
+   ],
+   "answer": "Programming the mind of a child and educating it",
+   "why": "He thought the speed of the machines was probably high enough already. The hard part was the program.",
+   "source": "https://archive.org/stream/MIND--COMPUTING-MACHINERY-AND-INTELLIGENCE/MIND_djvu.txt"
+  },
+  {
+   "question": "What did Samuel’s program try to bring its own score closer to?",
+   "choices": [
+    "The score from a search that had looked further",
+    "The score from its first game",
+    "The same score for every position"
+   ],
+   "answer": "The score from a search that had looked further",
+   "why": "The later search had looked further ahead, so its number was treated as the better one.",
+   "source": "https://archive.org/stream/rlbook2018/RLbook2018_djvu.txt"
+  },
+  {
+   "question": "A perceptron answers +1, but −1 was wanted. What does the rule do?",
+   "choices": [
+    "It lowers the weights of all A-units",
+    "It rewires the A-units that fired",
+    "It lowers the weights of the active A-units by one step"
+   ],
+   "answer": "It lowers the weights of the active A-units by one step",
+   "why": "Only the active units took part in the wrong answer. The wiring of the A-units is fixed.",
+   "source": "https://patents.google.com/patent/US3287649A/en"
+  },
+  {
+   "question": "What does the learning theorem promise?",
+   "choices": [
+    "A solution for every task",
+    "A solution in a finite number of corrections, if one exists",
+    "A solution only if all weights start at zero"
+   ],
+   "answer": "A solution in a finite number of corrections, if one exists",
+   "why": "The starting weights do not matter. If the units cannot express the answer, the theorem promises nothing.",
+   "source": "https://archive.org/stream/DTIC_AD0298258/DTIC_AD0298258_djvu.txt"
+  },
+  {
+   "question": "Where did the Mark I keep its learned weights?",
+   "choices": [
+    "In motor-driven potentiometers",
+    "In the patch panel",
+    "On a magnetic drum"
+   ],
+   "answer": "In motor-driven potentiometers",
+   "why": "The patch panel held the fixed wiring. A magnetic drum was planned for a Mark II, which was never built.",
+   "source": "https://archive.org/stream/DTIC_AD0256582/DTIC_AD0256582_djvu.txt"
+  },
+  {
+   "question": "A perceptron’s units each see only a small patch. Which question can it not answer?",
+   "choices": [
+    "Is any point in the picture dark?",
+    "Is the figure in one piece?",
+    "Is one certain point dark?"
+   ],
+   "answer": "Is the figure in one piece?",
+   "why": "Two distant ends decide together if the figure hangs together, and no unit sees both. The other two questions need only one point for each unit.",
+   "source": "https://archive.org/stream/DTIC_ADA078863/DTIC_ADA078863_djvu.txt"
+  },
+  {
+   "question": "What did the book of 1969 say about networks with more trained layers?",
+   "choices": [
+    "It proved that they must fail",
+    "It showed how to train them",
+    "It gave an opinion and asked for research to test it"
+   ],
+   "answer": "It gave an opinion and asked for research to test it",
+   "why": "The authors’ judgment was that the extension “is sterile”, and they called it an important research problem to confirm or reject this.",
+   "source": "https://archive.org/stream/DTIC_ADA164453/DTIC_ADA164453_djvu.txt"
+  }
+ ]
+}

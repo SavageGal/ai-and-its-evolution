@@ -1,0 +1,49 @@
+{
+ "kind": "diagram",
+ "title": "A convolutional network reads a digit",
+ "picture": "../visuals/03-lesson-digit-reader.svg",
+ "parts": [
+  {
+   "x": 12.7,
+   "y": 12.8,
+   "name": "Image",
+   "text": "A digit on 28 × 28 points. The pink frame marks the 5 × 5 points that each filter looks at in this moment. The frame visits every position in turn."
+  },
+  {
+   "x": 29.1,
+   "y": 12.8,
+   "name": "Filters",
+   "text": "Each filter is 25 weights and a bias, 26 numbers in all. Yellow weights are positive, pale yellow ones less so, white ones are zero and gray ones negative. In a real network nobody chooses them: training does."
+  },
+  {
+   "x": 42.8,
+   "y": 12.8,
+   "name": "Maps",
+   "text": "One map for each filter. A point is dark where the filter fits the image well. The first filter finds the top stroke, the third finds the slanted one. Every point in a map uses the same 26 weights."
+  },
+  {
+   "x": 56.4,
+   "y": 12.8,
+   "name": "Averaging",
+   "text": "Neighboring points are averaged, so the map gets coarser. A digit that is shifted a little then still looks similar. Averaging over 2 × 2 points is an example."
+  },
+  {
+   "x": 71.7,
+   "y": 12.8,
+   "name": "Later layers",
+   "text": "They combine what the maps have found. Only a stand-in is drawn here. The whole network of 1989 had 98,442 connections, but only 2,578 free parameters."
+  },
+  {
+   "x": 90,
+   "y": 12.8,
+   "name": "Answer",
+   "text": "One circle for each digit, and the lit one is the answer. This row is only an illustration. The network of 1989 could also refuse a digit. It had to refuse 9% of the handwritten ones to bring its error down to 1%."
+  },
+  {
+   "x": 52.2,
+   "y": 94.3,
+   "name": "Error signals",
+   "text": "In training, the answer is compared with the target, and the error signals run back, first into the later layers and from there to the filters. All these weights change. The finished network does not use this path."
+  }
+ ]
+}

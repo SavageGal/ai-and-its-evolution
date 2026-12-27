@@ -1,0 +1,71 @@
+{
+ "kind": "flow",
+ "title": "What Minsky and Papert proved, and what they did not",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Is more than one layer of weights trained?",
+   "text": "The proofs are about a perceptron with a single trained layer.",
+   "next": [
+    {
+     "to": "b",
+     "label": "Yes"
+    },
+    {
+     "to": "c",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Not proved",
+   "text": "The book offers an opinion, that this extension “is sterile”, and asks for research to confirm or reject it."
+  },
+  {
+   "id": "c",
+   "title": "Is there a limit on the A-units?",
+   "text": "The limit can be on how many points each unit may see, or on how large a patch.",
+   "next": [
+    {
+     "to": "d",
+     "label": "No"
+    },
+    {
+     "to": "e",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Not a weakness",
+   "text": "A perceptron exists for every way of sorting the pictures into two classes. Rosenblatt had proved this. The price is size: his construction uses one unit for each possible picture."
+  },
+  {
+   "id": "e",
+   "title": "What is the question about the picture?",
+   "text": "Two examples from the report of 1967.",
+   "next": [
+    {
+     "to": "f",
+     "label": "Is the number of dark points odd?"
+    },
+    {
+     "to": "g",
+     "label": "Is the figure in one piece?"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Proved: one unit must see everything",
+   "text": "Some unit has to look at the entire picture. If the units are simple AND gates, every possible one is needed."
+  },
+  {
+   "id": "g",
+   "title": "Proved: small patches cannot tell",
+   "text": "If units may be wired to distant points, some unit still needs very many: more than 800 on a grid of 100 × 100 points whose edges wrap round."
+  }
+ ]
+}

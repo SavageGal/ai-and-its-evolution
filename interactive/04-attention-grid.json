@@ -1,0 +1,49 @@
+{
+ "kind": "diagram",
+ "title": "Attention as a grid",
+ "picture": "../visuals/04-lesson-attention.svg",
+ "parts": [
+  {
+   "x": 6.4,
+   "y": 55.7,
+   "name": "Query",
+   "text": "What am I looking for? “It” asks with (2, 1). Each token makes its query from its own numbers. The queries of “chip” and “fan” are not part of the example."
+  },
+  {
+   "x": 94.7,
+   "y": 18.0,
+   "name": "Keys",
+   "text": "What do I offer? Each token makes one key: chip (2, 0), fan (0, 2) and it (1, 1)."
+  },
+  {
+   "x": 94.7,
+   "y": 29.7,
+   "name": "Blocked cells",
+   "text": "When writing, a token must not see the tokens after it. Their scores are set to minus infinity, so their weights become 0."
+  },
+  {
+   "x": 94.7,
+   "y": 49.5,
+   "name": "Scores",
+   "text": "The query multiplied with each key. For “chip” that is 2 × 2 + 1 × 0 = 4. The larger the score, the better the key fits the query."
+  },
+  {
+   "x": 94.7,
+   "y": 61.5,
+   "name": "Weights",
+   "text": "Each score is divided by √2, because the vectors have length 2. The softmax function then makes the results positive with a sum of 1. “Chip” gets the largest share, 0.576."
+  },
+  {
+   "x": 94.7,
+   "y": 73.8,
+   "name": "Values",
+   "text": "What do I pass on? Each value is multiplied by the weight above it. The thicker the line, the larger the weight."
+  },
+  {
+   "x": 94.7,
+   "y": 94.3,
+   "name": "Output",
+   "text": "The weighted sum of the values, (0.576, 0.140). The new vector of “it” now carries mostly “chip”."
+  }
+ ]
+}

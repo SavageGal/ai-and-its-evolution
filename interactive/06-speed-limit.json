@@ -1,0 +1,116 @@
+{
+ "kind": "flow",
+ "title": "What limits the speed: memory, arithmetic or links?",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Count the work for each byte",
+   "text": "How many operations does the program do for each byte it fetches from memory? MLP0, one of the first TPU’s main networks, does 200. Here one MAC counts as one operation.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Work out what the chip needs",
+   "text": "Divide the peak of the arithmetic by the memory bandwidth, and count operations in the same way. For the first TPU: 45.9 trillion ÷ 34 billion = 1,350 for each byte.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Does the program reach that number?",
+   "text": "Compare the two results. This is the corner of the roofline.",
+   "next": [
+    {
+     "to": "d",
+     "label": "No, it does less"
+    },
+    {
+     "to": "f",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Memory sets the ceiling",
+   "text": "The speed is at most the bandwidth times the operations for each byte. MLP0 can reach at most 200 ÷ 1,350, about 15 percent of the peak. A faster clock would gain it nothing.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Can one pass over the weights serve more inputs?",
+   "text": "This is batching, and it raises the operations for each byte. Two things stand in the way: each conversation needs its own KV cache, and an answer may have a time limit. For MLP0 it was 7 ms.",
+   "next": [
+    {
+     "to": "a",
+     "label": "Yes, count again"
+    },
+    {
+     "to": "g",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Arithmetic sets the ceiling",
+   "text": "The speed is at most the peak. A real program can stay well below it: on AMD’s MI355X, the firm Zyphra measured its own attention program at 53 percent of the FP8 peak, in short bursts on random inputs.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Do several chips share the work?",
+   "text": "A large model does not fit on one chip. Then the chips must exchange results.",
+   "next": [
+    {
+     "to": "h",
+     "label": "Yes"
+    },
+    {
+     "to": "j",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Does sending take longer than the work on the chip?",
+   "text": "The lower of the two ceilings tells how long the work on the chip takes, memory included. Divide the bytes that each chip sends by the speed of its links, and compare the two times. This supposes that a chip can send and work at the same time. If it cannot, the two times add up, and the speed stays below every ceiling.",
+   "next": [
+    {
+     "to": "i",
+     "label": "Yes"
+    },
+    {
+     "to": "j",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "The links set the speed",
+   "text": "Adding chips does not cure this: it shortens the computing faster than the talking."
+  },
+  {
+   "id": "j",
+   "title": "The lower of the two ceilings holds",
+   "text": "It is an upper limit and not a forecast. Electrical limits can lower it further. In a long run on the MI355X the clock settled at about 1.6 GHz, against the 2.4 GHz behind the peak. The board was below its power cap; the authors suspect a fast limit on current."
+  }
+ ]
+}

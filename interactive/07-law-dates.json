@@ -1,0 +1,79 @@
+{
+ "kind": "timeline",
+ "title": "Rules for AI and their dates, 2025 to 2028. The EU’s dates come through IBM and a university survey, not from the law itself",
+ "events": [
+  {
+   "date": "January 2025",
+   "title": "The US turns toward fewer barriers",
+   "text": "An order on safety from 2023 is withdrawn. A new one puts American leadership and fewer barriers first. There is no comprehensive federal law on AI, as of August 2026.",
+   "source": "https://arxiv.org/html/2608.15417v1"
+  },
+  {
+   "date": "February 2, 2025",
+   "title": "EU: the first bans apply",
+   "text": "The AI Act sorts uses by risk. The bans come first, for example on social scoring.",
+   "source": "https://www.ibm.com/think/topics/ai-act-timeline-implementation"
+  },
+  {
+   "date": "August 2, 2025",
+   "title": "EU: duties for makers of general-purpose models",
+   "text": "The duties cover documents, copyright and a public summary of the training content. Models from before August 2025 get until August 2, 2027.",
+   "source": "https://arxiv.org/html/2609.22712v1"
+  },
+  {
+   "date": "September 2025",
+   "title": "China: two labels on synthetic content",
+   "text": "Specified synthetic content must carry a visible label and a hidden one. China has no single AI law, as of August 2026. It has rules for kinds of service.",
+   "source": "https://arxiv.org/html/2608.15417v1"
+  },
+  {
+   "date": "June 2026",
+   "title": "US: export control hits two Anthropic models",
+   "text": "By Anthropic’s account and press reports, the government cites national security and bars foreigners from two models. It points to a demonstrated way around their safeguards, but makes no specific finding public. The order is not published, and its legal basis is not stated. Anthropic calls the method narrow and already known, and withdraws the models from everyone. Full access returns on July 1, after it has added a filter against that method.",
+   "source": "https://arxiv.org/pdf/2609.22882"
+  },
+  {
+   "date": "July 27, 2026",
+   "title": "EU: a second regulation moves the dates",
+   "text": "Regulation (EU) 2026/1744 was adopted on July 8 and is in force from July 27. That is six days before the heaviest duties would have started. High-risk uses on the Act’s list move from August 2, 2026, to December 2, 2027.",
+   "picture": "../visuals/07-lesson-dates-moved.svg",
+   "source": "https://www.ibm.com/think/topics/ai-act-timeline-implementation"
+  },
+  {
+   "date": "August 2, 2026",
+   "title": "EU: most of the Act applies",
+   "text": "A chatbot must let people know that they are dealing with AI, unless that is obvious. Generated text, images and some other content need a mark that machines can read.",
+   "source": "https://www.ibm.com/think/topics/eu-ai-act"
+  },
+  {
+   "date": "December 2, 2026",
+   "title": "EU: older generators, and new bans",
+   "text": "The marking duty now also covers generators that were on the market before August 2, 2026, except tools for standard editing. New bans cover AI that makes child-abuse material, or realistic intimate or sexual images of an identifiable person without consent. A provider breaks them if that is the purpose, or if it is foreseeable and safeguards are missing.",
+   "source": "https://www.ibm.com/think/topics/ai-act-timeline-implementation"
+  },
+  {
+   "date": "Planned: January 1, 2027",
+   "title": "New York: incident reports",
+   "text": "A state law takes effect that makes developers of the most capable models report critical safety incidents. California has passed such a law too.",
+   "source": "https://arxiv.org/pdf/2609.22882"
+  },
+  {
+   "date": "Planned: August 2, 2027",
+   "title": "EU: older general-purpose models",
+   "text": "General-purpose models that were on the market before August 2025 must comply from this date.",
+   "source": "https://www.ibm.com/think/topics/ai-act-timeline-implementation"
+  },
+  {
+   "date": "Planned: December 2, 2027",
+   "title": "EU: high-risk uses on the list",
+   "text": "Examples are biometrics, critical infrastructure (road traffic, water, gas, heating, electricity), education, hiring and law enforcement. These duties were first planned for August 2, 2026.",
+   "source": "https://www.ibm.com/think/topics/ai-act-timeline-implementation"
+  },
+  {
+   "date": "Planned: August 2, 2028",
+   "title": "EU: AI inside products",
+   "text": "AI that is a safety part of a product on the Act’s list, or is itself such a product, if that product needs a check by a third party. Certain toys and elevators are examples.",
+   "source": "https://www.ibm.com/think/topics/ai-act-timeline-implementation"
+  }
+ ]
+}

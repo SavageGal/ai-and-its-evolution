@@ -1,0 +1,96 @@
+{
+ "kind": "flow",
+ "title": "Should several agents share this task?",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Does the task split into parts that can be done separately?",
+   "text": "Financial analysis did in the study. Step-by-step planning did not.",
+   "next": [
+    {
+     "to": "b",
+     "label": "No"
+    },
+    {
+     "to": "c",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Use one agent",
+   "text": "On step-by-step planning, teams did 39% to 70% worse than one agent."
+  },
+  {
+   "id": "c",
+   "title": "Does one agent already succeed in more than about 45% of cases?",
+   "text": "Measure this first.",
+   "next": [
+    {
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "to": "e",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Stay with one agent",
+   "text": "Above that level, more agents tended to make things worse."
+  },
+  {
+   "id": "e",
+   "title": "Is there a clear number to improve?",
+   "text": "METR calls its data on this noisy.",
+   "next": [
+    {
+     "to": "f",
+     "label": "No"
+    },
+    {
+     "to": "g",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Avoid a large group",
+   "text": "Large groups seemed to do harm when they had to invent their own measure. Agents passed on wrong assumptions without doubting them."
+  },
+  {
+   "id": "g",
+   "title": "Does a coordinator check the parts?",
+   "text": "It lowers the spread of errors, but does not end it.",
+   "next": [
+    {
+     "to": "h",
+     "label": "No"
+    },
+    {
+     "to": "i",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Add one first",
+   "text": "Among agents that worked apart, errors grew 17.2 times.",
+   "next": [
+    {
+     "to": "i"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Try a team, and compare it with one agent",
+   "text": "Give both the same computing. Teams did 57% to 81% better on financial analysis. Under a coordinator that checked, errors still grew 4.4 times."
+  }
+ ]
+}

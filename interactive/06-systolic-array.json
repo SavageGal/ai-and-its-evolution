@@ -1,0 +1,49 @@
+{
+ "kind": "diagram",
+ "title": "A 2 × 2 systolic array in clock 3",
+ "picture": "../visuals/06-lesson-systolic-array.svg",
+ "parts": [
+  {
+   "x": 12.8,
+   "y": 10.5,
+   "name": "Inputs",
+   "text": "Two vectors arrive: (5, 6) and then (7, 8). The second number of each enters the bottom row one clock late, so that it meets the right sum. In clock 3 only the 8 is left to enter."
+  },
+  {
+   "x": 62.2,
+   "y": 33.5,
+   "name": "Weight",
+   "text": "The weights are loaded before the work starts and stay in place. The top row holds 1 and 2, the bottom row 3 and 4. In the first TPU each cell works with 8-bit numbers."
+  },
+  {
+   "x": 62.2,
+   "y": 71.2,
+   "name": "Multiply and add",
+   "text": "In every working cell the input is multiplied by the weight, and the product is added to the sum from above. In the lower left cell: 7 + 8 × 3 = 31."
+  },
+  {
+   "x": 62.2,
+   "y": 54.7,
+   "name": "Passing right",
+   "text": "The 6 was used in the lower left cell in clock 2. A register held it for one clock, and now the next cell uses it. It is read from the buffer once and used twice. In a 256-wide array it would be used 256 times."
+  },
+  {
+   "x": 95.6,
+   "y": 51.1,
+   "name": "Passing down",
+   "text": "The 10 is the sum that the upper right cell made in clock 2. Now the cell below adds its own product: 10 + 6 × 4 = 34. No cell needs an address, only its neighbors."
+  },
+  {
+   "x": 69.4,
+   "y": 87.6,
+   "name": "Results",
+   "text": "31 belongs to the second vector and 34 to the first. Both step out of their registers when clock 3 ends. The 23 stepped out one clock earlier, and 46 follows when clock 4 ends. Together: (23, 34) and (31, 46), as in the matrix product."
+  },
+  {
+   "x": 37.8,
+   "y": 14.6,
+   "name": "Idle cell",
+   "text": "No input is left for this cell, so it does nothing. This is the cost of filling and emptying: the array needs 4 clocks for 8 MACs, half of what four cells could do."
+  }
+ ]
+}

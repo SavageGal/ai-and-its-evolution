@@ -1,0 +1,96 @@
+{
+ "kind": "flow",
+ "title": "One round of backpropagation, with numbers",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Set up the smallest network",
+   "text": "One input, one hidden unit, one output, no bias. The input is 1, both weights are 0.5, the target is 1 and the learning rate is 0.5. Both units use the logistic function, a smooth S-curve.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Forward: the hidden unit",
+   "text": "logistic(0.5 × 1) = 0.622 in the first round.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Forward: the output",
+   "text": "logistic(0.5 × 0.622) = 0.577 in the first round.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Is the output close enough to the target?",
+   "text": "The target is 1, and 0.577 is still far from it.",
+   "next": [
+    {
+     "to": "i",
+     "label": "Yes"
+    },
+    {
+     "to": "e",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Backward: the output signal",
+   "text": "The error times the slope of the unit. The slope is output × (1 − output). So (1 − 0.577) × 0.577 × 0.423 = 0.103.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Backward: the hidden signal",
+   "text": "The unit’s own slope, times the signal from the output, times the old weight between them: 0.622 × 0.378 × 0.103 × 0.5 = 0.0121. That is eight to nine times weaker than the output signal.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Change the second weight",
+   "text": "The old weight, plus the learning rate times the signal at its far end, times the activity at its near end: 0.5 + 0.5 × 0.103 × 0.622 = 0.532.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Change the first weight",
+   "text": "0.5 + 0.5 × 0.0121 × 1 = 0.506. With both new weights, the next forward run gives 0.582 instead of 0.577.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Keep the weights",
+   "text": "The network is ready for use. It now needs only the forward steps."
+  }
+ ]
+}

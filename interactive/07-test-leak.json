@@ -1,0 +1,131 @@
+{
+ "kind": "flow",
+ "title": "How test questions leak into the training text",
+ "steps": [
+  {
+   "id": "a",
+   "title": "The test is public",
+   "text": "Anyone can read its questions, and so can a program that collects text.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Training text is collected",
+   "text": "It comes from news, forums, social media and other public pages. A copy of the test can be among them.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Does the filter find a copy?",
+   "text": "The usual filter looks for shared strings. For GPT-3, a leak meant 13 words in a row that also stand in the test.",
+   "next": [
+    {
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "to": "e",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Is the copy really taken out?",
+   "text": "OpenAI tried to do this for GPT-3, but a program fault left part of the test material in.",
+   "next": [
+    {
+     "to": "x",
+     "label": "Yes"
+    },
+    {
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Is there a reworded copy?",
+   "text": "Other words, same question. The filter cannot see it.",
+   "next": [
+    {
+     "to": "f",
+     "label": "Yes"
+    },
+    {
+     "to": "x",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "x",
+   "title": "No leak by this path",
+   "text": "No copy was left here to raise the score. One that nobody noticed still might."
+  },
+  {
+   "id": "f",
+   "title": "The model trains on the test",
+   "text": "In an experiment of 2023, a Llama 2 model trained on reworded questions scored 85.9 on MMLU. The string filter saw nothing.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "What happens on fresh questions?",
+   "text": "Researchers write new ones of the same kind and compare the two scores.",
+   "next": [
+    {
+     "to": "h",
+     "label": "The score falls"
+    },
+    {
+     "to": "i",
+     "label": "It hardly moves"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "The old score promised too much",
+   "text": "A leak is one possible reason, not the only one. For the new ImageNet test, the authors blamed slightly harder pictures.",
+   "next": [
+    {
+     "to": "k"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "The old score holds up",
+   "text": "With 1,205 new school problems, many of the strongest models lost very little. Some others lost up to 8%.",
+   "next": [
+    {
+     "to": "k"
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "title": "The fresh questions are published",
+   "text": "The team behind the school problems first kept them private so that they would not leak, and promised to publish them by June 2025. A published test can leak like the first.",
+   "next": [
+    {
+     "to": "a"
+    }
+   ]
+  }
+ ]
+}

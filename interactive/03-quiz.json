@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself",
+ "questions": [
+  {
+   "question": "Why is a hidden layer harder to train than the output layer?",
+   "choices": [
+    "Its weights cannot be changed",
+    "The data do not say what a hidden unit should do",
+    "It has no input"
+   ],
+   "answer": "The data do not say what a hidden unit should do",
+   "why": "The training data give a target for the output only. Backpropagation builds a hidden unit’s signal from the signals of the units it feeds.",
+   "source": "https://archive.org/stream/DTIC_ADA164453/DTIC_ADA164453_djvu.txt"
+  },
+  {
+   "question": "In the round with numbers, how strong is the hidden signal next to the output signal?",
+   "choices": [
+    "Eight to nine times weaker",
+    "Equally strong",
+    "Twice as strong"
+   ],
+   "answer": "Eight to nine times weaker",
+   "why": "It is 0.0121 against 0.103. The unit’s slope and the weight of 0.5 both make it smaller.",
+   "source": "https://archive.org/stream/DTIC_ADA164453/DTIC_ADA164453_djvu.txt"
+  },
+  {
+   "question": "The first layer has four maps, each with one shared filter of 5 × 5 weights and a bias. How many weights is that?",
+   "choices": [
+    "2,304",
+    "1,808,640",
+    "104"
+   ],
+   "answer": "104",
+   "why": "4 × 26 = 104. There are 2,304 units, and with separate weights for each they would need 1,808,640.",
+   "source": "https://proceedings.neurips.cc/paper/1989/file/53c3bce66e43be4f209556518c2fcb54-Paper.pdf"
+  },
+  {
+   "question": "In 1996, how did a network by LeCun compare with the fast support vector machine on digits?",
+   "choices": [
+    "More errors, but less arithmetic",
+    "Fewer errors and less arithmetic",
+    "Fewer errors, but more arithmetic"
+   ],
+   "answer": "Fewer errors and less arithmetic",
+   "why": "It made 0.9% errors against 1.1%, with little more than half the arithmetic. The numbers come from two developers of support vector machines.",
+   "source": "https://proceedings.neurips.cc/paper/1996/file/b495ce63ede0f4efc9eec62cb947c162-Paper.pdf"
+  },
+  {
+   "question": "In the simplest form of Tesauro’s method, what is an estimate in the middle of a game pulled toward?",
+   "choices": [
+    "The next estimate",
+    "The move of an expert",
+    "The final result"
+   ],
+   "answer": "The next estimate",
+   "why": "Only the last position is compared with the real result. Tesauro himself chose a setting between this form and comparing every position with the result.",
+   "source": "https://proceedings.neurips.cc/paper/1991/file/68ce199ec2c5517597ce0a4d89620f55-Paper.pdf"
+  },
+  {
+   "question": "Why was AlexNet split over two graphics cards?",
+   "choices": [
+    "The contest demanded it",
+    "One card was kept for testing",
+    "The memory of one card limited its size"
+   ],
+   "answer": "The memory of one card limited its size",
+   "why": "Each card had 3 GB. The two halves exchanged data only at certain layers.",
+   "source": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf"
+  },
+  {
+   "question": "A plain network of 34 layers did worse than one of 18. What do the authors of the bypass say about the cause?",
+   "choices": [
+    "Fading signals were probably not the cause",
+    "Fading signals were the proven cause",
+    "There were too few training pictures"
+   ],
+   "answer": "Fading signals were probably not the cause",
+   "why": "The networks used batch normalization, and their backward signals were healthy. The authors’ hypothesis is that a correction is easier to learn than a whole new output.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1512.03385"
+  },
+  {
+   "question": "What did AlphaGo Zero do without?",
+   "choices": [
+    "Practice games",
+    "Games played by humans",
+    "Special chips"
+   ],
+   "answer": "Games played by humans",
+   "why": "It learned only from its own games. DeepMind says that it beat the version that had beaten Lee Sedol by 100 games to 0.",
+   "source": "https://deepmind.google/blog/alphago-zero-starting-from-scratch/"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "kind": "flow",
+ "title": "One round after another: match, choose, act",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Load the case",
+   "text": "Working memory gets the facts of the present case. Rule memory already holds the rules.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Match",
+   "text": "Compare the rules with working memory and note all that fit. Several may fit at once.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Is there a fit that has not run yet?",
+   "text": "The same rule never runs twice on the same data. Without this, a rule whose facts stay as they are would fit again in every round.",
+   "next": [
+    {
+     "to": "d",
+     "label": "Yes"
+    },
+    {
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Choose one",
+   "text": "Prefer rules that fit the most recent facts, and prefer rules with narrower conditions. So when both fit the same facts, a special case goes before the general rule.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Act",
+   "text": "Do what the rule says. This usually changes working memory, so other rules may fit in the next round.",
+   "next": [
+    {
+     "to": "b",
+     "label": "Next round"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Stop",
+   "text": "No rule is left to run, so the run ends."
+  }
+ ]
+}

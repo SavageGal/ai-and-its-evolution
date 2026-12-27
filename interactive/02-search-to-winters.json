@@ -1,0 +1,80 @@
+{
+ "kind": "timeline",
+ "title": "Search, rules and two winters, 1950 to 1997",
+ "events": [
+  {
+   "date": "1950",
+   "title": "Shannon counts the lines of a chess game",
+   "text": "Claude Shannon takes about 30 legal moves in a typical position and about 40 moves by each side. That makes about 10¹²⁰ lines of play. By his figures, a machine that finishes one line every microsecond would need over 10⁹⁰ years for its first move. His advice is to pick the lines worth following.",
+   "picture": "../visuals/02-lesson-search-tree.svg",
+   "source": "https://archive.computerhistory.org/projects/chess/related_materials/text/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon.062303002.pdf"
+  },
+  {
+   "date": "1959",
+   "title": "A program that works on the difference",
+   "text": "Newell, Shaw and Simon describe the General Problem Solver. It asks “What’s the difference between what I have and what I want?” Then it looks for an operator, a step that changes the state, to reduce that difference. If the operator cannot be used yet, making it usable becomes a smaller problem of its own.",
+   "source": "https://archive.org/stream/bitsavers_randiplP15roblemSolvingProgramFeb59_1757450/P-1584_Report_On_A_General_Problem-Solving_Program_Feb59_djvu.txt"
+  },
+  {
+   "date": "1972 to 1973",
+   "title": "Lighthill reports, and a British council cuts",
+   "text": "The British Science Research Council had asked James Lighthill, a mathematician from outside the field, to survey AI. His report is dated July 1972 and appears the next year. It says that no part of the field has had the major impact once promised, and that researchers failed to see what multiplying choices would do. A history in IEEE Spectrum says that the council then cut deeply into AI and robotics.",
+   "source": "https://spectrum.ieee.org/freddy-robot-british-ai-winter"
+  },
+  {
+   "date": "1975",
+   "title": "MYCIN reasons from the question back to the facts",
+   "text": "A program from Stanford gives advice on infections, in particular bacterial infections of the blood. It starts from a goal and works back through the rules that could establish it. When no rule can settle a point, it asks the user. It has 200 rules, and no single goal uses more than about 30 of them, so it can try all the relevant ones.",
+   "source": "https://archive.org/stream/DTIC_ADA019641/DTIC_ADA019641_djvu.txt"
+  },
+  {
+   "date": "1975",
+   "title": "A new director asks how success is measured",
+   "text": "George Heilmeier takes over the US defense research agency. He asks every program what is new in it and how success will be measured. For AI, he recalls, “I didn’t get any answers”. The agency’s history says that its AI budget as a whole did not shrink under him, but moved from basic toward applied work. A review of 2018 says instead that this agency and others abruptly stopped paying.",
+   "source": "https://archive.org/stream/DTIC_ADA239925/DTIC_ADA239925_djvu.txt"
+  },
+  {
+   "date": "1977",
+   "title": "A personal computer made for Lisp",
+   "text": "A group at MIT reports on its Lisp machine. Large programs did not fit well into 18-bit addresses, and the users of a shared computer crowded each other out of memory. The new machine has 24-bit virtual addresses, serves one user at a time, and can store a list in half the usual space. The limit: the hunt for unused memory could freeze a machine for minutes in a large address space. Of its remedy the group writes: “We have not implemented it yet”.",
+   "picture": "../visuals/02-lesson-compact-list.svg",
+   "source": "https://archive.org/stream/DTIC_ADA062178/DTIC_ADA062178_djvu.txt"
+  },
+  {
+   "date": "1980",
+   "title": "R1 plans computer orders",
+   "text": "R1 takes a customer’s order for a VAX-11/780 computer and returns diagrams that show where everything goes. It has 772 rules and knows 420 components. Its author, John McDermott, reports a trial with 50 orders. Six experts found 12 errors in what the program knew. After repair and a second run, all the orders were right. Digital, which sold the computer, supported his work.",
+   "source": "https://cdn.aaai.org/AAAI/1980/AAAI80-076.pdf"
+  },
+  {
+   "date": "1982",
+   "title": "Japan starts its Fifth Generation project",
+   "text": "Japan’s trade ministry wants to strengthen the country’s computer industry with large parallel computers for AI, programmed in logic. The target is about 1,000 processors. In 1983 the US agency DARPA plans a program called Strategic Computing, by one later account an answer to Japan. DARPA estimates its first five years at about $600 million.",
+   "source": "https://arxiv.org/pdf/2201.10816"
+  },
+  {
+   "date": "1986",
+   "title": "High hopes, and a cheaper rival",
+   "text": "Symbolics, a maker of Lisp machines, says that it expects more than $100 million of revenue this year. A US Air Force review gives the price of a Lisp machine in 1985 as $55,000. It says that newer personal computers with 32-bit processors give about half the performance and can already stand in for one.",
+   "source": "https://archive.org/stream/DTIC_ADA175456/DTIC_ADA175456_djvu.txt"
+  },
+  {
+   "date": "1987",
+   "title": "Half of the rules change every year",
+   "text": "R1 now has 6,200 rules and covers about 20,000 parts, say two Digital employees and a Yale researcher. About half of the rules change every year. They warn that years of changes can turn an orderly set of rules into “a rat’s nest of special rules”.",
+   "source": "https://cdn.aaai.org/AAAI/1987/AAAI87-148.pdf"
+  },
+  {
+   "date": "1990",
+   "title": "Expert systems on cheap PCs",
+   "text": "A US Navy laboratory reports that useful expert systems are being built on cheap PCs, many of them by engineers and scientists who were not trained for it. It advises staying below about 2,000 rules. Much larger systems are often slow and can be hard to test. A review of 2018 dates the second winter from 1987 to 1993, so by its dates this report falls in the middle.",
+   "source": "https://archive.org/stream/DTIC_ADA233124/DTIC_ADA233124_djvu.txt"
+  },
+  {
+   "date": "May 1997",
+   "title": "Search wins at chess, with knowledge built in",
+   "text": "IBM’s Deep Blue beats the world champion, Garry Kasparov, by 3.5 to 2.5. It joins 30 ordinary processors to 480 chess chips. Kasparov had won in 1996. In the view of its designer Feng-hsiung Hsu, speed by itself had apparently not been enough. One goal for the new chip was to build in all the chess knowledge that would fit.",
+   "source": "https://archive.computerhistory.org/projects/chess/related_materials/text/5-4.IBM's_deep_blue_chess_grandmaster_chips/5-4.IBM's_deep_blue_chess_grandmaster_chips.hsu-fh.1999.IEEE.062303055.sm.pdf"
+  }
+ ]
+}

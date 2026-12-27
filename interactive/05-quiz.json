@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself",
+ "questions": [
+  {
+   "question": "Who carries out the action in an agent’s loop?",
+   "choices": [
+    "The model’s weights",
+    "A program around the model",
+    "The person who gave the task"
+   ],
+   "answer": "A program around the model",
+   "why": "The model only writes text. In ReAct, a program carried out each action and returned the result.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2210.03629"
+  },
+  {
+   "question": "Four answers to one question are all wrong. What does DeepSeek’s method learn from them?",
+   "choices": [
+    "Nothing",
+    "To avoid all four",
+    "To prefer the shortest one"
+   ],
+   "answer": "Nothing",
+   "why": "Each reward is compared with the mean of its group. If all are equal, no answer stands out.",
+   "source": "https://arxiv.org/pdf/2501.12948"
+  },
+  {
+   "question": "A model’s written steps do not mention anything bad. What follows?",
+   "choices": [
+    "It did nothing bad",
+    "It must be hiding something",
+    "Bad behavior is not ruled out"
+   ],
+   "answer": "Bad behavior is not ruled out",
+   "why": "Anthropic staff concluded that reading the steps can reveal bad behavior but cannot rule it out.",
+   "source": "https://arxiv.org/pdf/2505.05410"
+  },
+  {
+   "question": "In OpenAI’s sabotage test, which monitors did GPT-6.3 Astra never get past?",
+   "choices": [
+    "Those that saw its actions",
+    "Those that saw only its reasoning",
+    "All of them"
+   ],
+   "answer": "Those that saw its actions",
+   "why": "It got past some monitors that saw only the reasoning, but none that saw its actions.",
+   "source": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+  },
+  {
+   "question": "METR staged 861 attempts at Anthropic to start an unwatched agent. How many were blocked?",
+   "choices": [
+    "Nearly all",
+    "About half",
+    "15%"
+   ],
+   "answer": "15%",
+   "why": "Only 2% were shown to a person, and nobody flagged one as especially suspicious. METR’s testers knew the weak points.",
+   "source": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  },
+  {
+   "question": "One agent succeeds in 60% of cases. What did the study of 260 set-ups find for teams on such tasks?",
+   "choices": [
+    "More agents tended to make things worse",
+    "More agents always helped",
+    "Only the cost changed"
+   ],
+   "answer": "More agents tended to make things worse",
+   "why": "This tended to happen once a single agent succeeded in more than about 45% of cases.",
+   "source": "https://arxiv.org/pdf/2512.08296"
+  },
+  {
+   "question": "METR gives GPT-6 Astra 40 hours and Claude Opus 5.5 39 hours. Which one is ahead?",
+   "choices": [
+    "GPT-6 Astra",
+    "Claude Opus 5.5",
+    "The figures cannot tell"
+   ],
+   "answer": "The figures cannot tell",
+   "why": "The 95% ranges are 13 to 2,645 hours and 12 to 1,253 hours. The shorter lies almost wholly inside the longer.",
+   "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+  },
+  {
+   "question": "A design passes its official tests. What did imec’s study show?",
+   "choices": [
+    "It is correct",
+    "It may still be wrong",
+    "It has probably been copied"
+   ],
+   "answer": "It may still be wrong",
+   "why": "At least 31 of 448 designs that had passed were wrong.",
+   "source": "https://arxiv.org/pdf/2611.37679"
+  }
+ ]
+}

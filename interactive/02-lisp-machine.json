@@ -1,0 +1,55 @@
+{
+ "kind": "diagram",
+ "title": "The Lisp machine, simplified",
+ "picture": "../visuals/02-lesson-lisp-machine.svg",
+ "parts": [
+  {
+   "x": 9.4,
+   "y": 31.5,
+   "name": "Disk and memory",
+   "text": "Virtual addresses have 24 bits. That gives 64 times as many addresses as 18 bits. On the shared computer, much time was lost moving pages to and from the disk. Here one user at a time has the whole machine."
+  },
+  {
+   "x": 22.8,
+   "y": 72.0,
+   "name": "Stack buffer",
+   "text": "The machine has no cache. Instead a small memory holds the top of the stack, the part of memory that Lisp programs touch most. In this drawing the two words to be added wait there."
+  },
+  {
+   "x": 46.4,
+   "y": 87.4,
+   "name": "Type",
+   "text": "Five bits that say what kind of object this is. Every object carries them beside its 24-bit pointer."
+  },
+  {
+   "x": 38.9,
+   "y": 87.4,
+   "name": "CDR code",
+   "text": "Two bits that say where the next cell of a list is. If it simply follows in memory, the second pointer can be left out. Type, pointer and CDR code take 5 + 24 + 2 = 31 of the 32 bits. The white box is the bit left over."
+  },
+  {
+   "x": 87.8,
+   "y": 67.7,
+   "name": "Bit-field hardware",
+   "text": "This takes bit fields out of a word and puts them back, which is what tags need. It is the special help in a processor that its makers’ report calls very unspecialized."
+  },
+  {
+   "x": 57.8,
+   "y": 40.6,
+   "name": "Type check",
+   "text": "The basic operations all check types. So an “add” can refuse something that is not a number."
+  },
+  {
+   "x": 77.1,
+   "y": 40.6,
+   "name": "Arithmetic",
+   "text": "The sum is made only from two numbers. Afterward the result needs a type of its own again."
+  },
+  {
+   "x": 89.7,
+   "y": 33.5,
+   "name": "Microcode",
+   "text": "The inner instructions of the processor. A large memory for them made a general processor into a Lisp computer. The dashed frame shows the steps that they run."
+  }
+ ]
+}

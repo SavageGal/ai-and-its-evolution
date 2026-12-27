@@ -1,0 +1,92 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: transformers",
+ "cards": [
+  {
+   "front": "Why did translation without attention get worse for long sentences?",
+   "back": "The whole sentence had to fit into one vector of fixed length. A long sentence got no more room than a short one.",
+   "hint": "Ideas",
+   "picture": "../visuals/04-lesson-squeeze.svg",
+   "source": "https://ar5iv.labs.arxiv.org/html/1409.0473"
+  },
+  {
+   "front": "Why is 26.75 against 17.82 a fair pair of scores?",
+   "back": "Both networks had the same data, vocabulary and training time. Other networks without attention scored higher in the same test, but they were built differently.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1409.0473"
+  },
+  {
+   "front": "Why does a transformer add a code for the position?",
+   "back": "Attention by itself ignores the order of the tokens.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1706.03762"
+  },
+  {
+   "front": "Why are the scores divided before the softmax?",
+   "back": "With long vectors the products grow, one weight nears 1, and the slope for learning almost vanishes. The authors suspected that this is why scaling helps.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1706.03762"
+  },
+  {
+   "front": "What are several heads good for?",
+   "back": "Each has its own learned projections, so the heads can look for different things. The base model of 2017 has eight.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1706.03762"
+  },
+  {
+   "front": "How did the advice on size change from 2020 to 2022, for ten times the computing?",
+   "back": "2020: 5.5 times the parameters and 1.8 times the text. 2022: about 3.2 times each.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/2203.15556"
+  },
+  {
+   "front": "Why can a smaller model, trained for longer, be the better choice?",
+   "back": "The rule of 2022 finds the cheapest training and ignores the cost of use. For a given quality, the smaller model is cheaper to run, wrote Meta’s Llama team.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/2302.13971"
+  },
+  {
+   "front": "Do assistants agree with you too easily?",
+   "back": "A 2023 study by Anthropic staff tested five assistants, from Anthropic, OpenAI and Meta. All five consistently told users what they already believed, in four kinds of writing task.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/2310.13548"
+  },
+  {
+   "front": "What did independent researchers find in Whisper, OpenAI’s speech recognizer?",
+   "back": "In spring 2023, about 1% of the transcriptions held invented phrases or sentences. In December, probably thanks to an update, only 12 of the 187 faulty pieces still failed.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/2402.08021"
+  },
+  {
+   "front": "How does latent diffusion save work?",
+   "back": "It works on a compressed picture. One version turns 256 × 256 × 3 numbers into 32 × 32 × 4, which is 48 times fewer. Fine detail can suffer.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/2112.10752"
+  },
+  {
+   "front": "Token",
+   "back": "A piece of text that the model handles as one unit: a whole common word, or a part of a rare one.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/1508.07909"
+  },
+  {
+   "front": "Softmax",
+   "back": "A function that turns scores into weights: all positive, with a sum of 1.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/1706.03762"
+  },
+  {
+   "front": "KV cache",
+   "back": "The stored keys and values of all earlier tokens. It saves repeated work and grows by the same amount with each token.",
+   "hint": "Words",
+   "picture": "../visuals/04-lesson-cache.svg",
+   "source": "https://ar5iv.labs.arxiv.org/html/2211.05102"
+  },
+  {
+   "front": "Reward model",
+   "back": "A second network that learns to predict which answer people prefer. Its score is the reward when the assistant practices.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/2203.02155"
+  }
+ ]
+}

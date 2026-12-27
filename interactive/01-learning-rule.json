@@ -1,0 +1,95 @@
+{
+ "kind": "flow",
+ "title": "The perceptron’s learning rule",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Start with any weights",
+   "text": "Zero will do. Each weight belongs to one A-unit. The rule needs a teacher who knows the right answers.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Show the next pattern",
+   "text": "Some A-units switch on. Call them the active units. Their own wiring is fixed and does not learn.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Add up and answer",
+   "text": "The R-unit adds the A-units’ signals, each multiplied by its weight. A sum above 0 gives +1, and one below 0 gives −1. In the worked example, a sum of exactly 0 counts as a mistake.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Was the answer right?",
+   "text": "The teacher compares it with the answer that was wanted.",
+   "next": [
+    {
+     "to": "g",
+     "label": "Yes"
+    },
+    {
+     "to": "e",
+     "label": "No, +1 was wanted"
+    },
+    {
+     "to": "f",
+     "label": "No, −1 was wanted"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Raise",
+   "text": "Add one fixed step to the weight of every active A-unit.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Lower",
+   "text": "Take the same step off the weight of every active A-unit.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Is every pattern right now?",
+   "text": "If some set of weights solves the task, this point comes after a finite number of corrections, whatever the starting weights. If there is none, the theorem promises nothing.",
+   "next": [
+    {
+     "to": "b",
+     "label": "No, keep the patterns coming"
+    },
+    {
+     "to": "h",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Keep the weights",
+   "text": "The rule has found them. Nobody chose them. In the worked example that takes four corrections."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "kind": "timeline",
+ "title": "Chips for one sum, about 1990 to December 2026",
+ "events": [
+  {
+   "date": "About 1990",
+   "title": "Intel lets physics do the sum",
+   "text": "Intel’s 80170NX, called ETANN, holds 64 neurons and 10,240 synapses. Each synapse multiplies a voltage by its weight and gives a current, and the currents add up on a shared line. A US Air Force thesis of 1992 credits one chip with more than 2 billion MACs per second. The same thesis names the price in precision: about 7.5 bits for a weight, and in the worst case as few as 4 bits for the processing after ten years.",
+   "picture": "../visuals/06-lesson-synapses.svg",
+   "source": "https://archive.org/stream/DTIC_ADA259077/DTIC_ADA259077_djvu.txt"
+  },
+  {
+   "date": "About 1990",
+   "title": "Digital chips multiply side by side",
+   "text": "The chip CNAPS has 64 multipliers of 16 by 8 bits, all obeying one instruction at a time. The MA-16, built for a system called Synapse-1, does sixteen 16-bit multiplications at once in a systolic design. That idea comes back in the first TPU.",
+   "source": "https://arxiv.org/pdf/1704.04760"
+  },
+  {
+   "date": "Later, no date given",
+   "title": "An analog team turns digital",
+   "text": "The US Navy’s laboratory at China Lake had helped to design ETANN. In a later paper its engineers say that whole systems of digital chips now pack in about as much computing, while the fixed analog circuit limited which computations were possible. Their next system uses CNAPS.",
+   "source": "https://archive.org/stream/NASA_NTRS_Archive_19950018834/NASA_NTRS_Archive_19950018834_djvu.txt"
+  },
+  {
+   "date": "November 2006",
+   "title": "A graphics chip that runs C",
+   "text": "Nvidia’s G80 replaces separate vertex and pixel units with one kind of processor, and CUDA lets a programmer write C for it. Nvidia calls it the first GPU to support C. Until 2007, one research group recalled, an algorithm had to be disguised as graphics operations.",
+   "source": "https://www.nvidia.com/content/pdf/fermi_white_papers/nvidiafermicomputearchitecturewhitepaper.pdf"
+  },
+  {
+   "date": "2010",
+   "title": "A graphics card learns to read digits",
+   "text": "A Swiss group trains plain networks on a GTX 280 card. The forward and backward passes run 40 times faster than on “standard microprocessors”; the paper names no model for this comparison. The best network has 12 million weights and takes 114.5 hours.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1003.0358"
+  },
+  {
+   "date": "2013 to 2015",
+   "title": "Google builds its own chip for answering",
+   "text": "In 2013 Google estimates that three minutes of voice search per user per day would force it to double its data centers, if ordinary processors did the work. Its answer, the first Tensor Processing Unit, is in service in 2015: 65,536 small MACs in a systolic array. For training, Google buys graphics chips.",
+   "source": "https://arxiv.org/pdf/1704.04760"
+  },
+  {
+   "date": "2017",
+   "title": "Matrix units inside the graphics chip",
+   "text": "Nvidia’s V100 brings its first Tensor Cores, units made for matrix arithmetic. They work on 16-bit numbers. The chip’s memory delivers 900 GB/s, by Nvidia’s figures. The GTX 280 of 2008 had 142.",
+   "source": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/nvidia-ampere-architecture-whitepaper.pdf"
+  },
+  {
+   "date": "2017",
+   "title": "Training moves to 16 bits",
+   "text": "Tiny corrections vanish in FP16: anything below 2⁻²⁴ becomes zero. A paper by Nvidia and Baidu gives two cures. Keep a master copy of the weights in FP32, and multiply the error signal by a constant before the backward pass, then divide it out. Memory use falls by roughly half.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1710.03740"
+  },
+  {
+   "date": "2020",
+   "title": "A network inside a microcontroller",
+   "text": "The TensorFlow Lite Micro paper describes a large embedded system: at most 1 MB of SRAM beside a few megabytes of flash. Its authors run a model that detects a person in a picture on a Cortex-M4 at 96 MHz. With Arm’s tuned routines it takes 4.86 million cycles.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2010.08678"
+  },
+  {
+   "date": "2022",
+   "title": "Eight bits for training, in two shapes",
+   "text": "A paper proposes FP8 in two layouts. The one with more mantissa is for weights and activations, the one with more exponent is for gradients. Nvidia’s H100 of the same year supports FP8.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2209.05433"
+  },
+  {
+   "date": "2025",
+   "title": "Pulses and analog sums, again",
+   "text": "In May Innatera launches Pulsar, a microcontroller with twelve digital spiking cores and four analog ones. In June EnCharge AI presents the EN100, an analog chip that adds up charge on capacitors. A review of 2026 calls Pulsar commercially available. No opened source shows the EN100 on sale.",
+   "source": "https://spectrum.ieee.org/innatera-neuromorphic-chip"
+  },
+  {
+   "date": "December 2026",
+   "title": "Fast arithmetic, hungry for data",
+   "text": "Nvidia marks its Rubin rack “Available Now” and gives one chip 17,500 TFLOPS in FP8 and 19.2 TB/s of memory bandwidth. By these figures, each byte must feed about 911 operations before the arithmetic is busy. Writing for one user with 8-bit weights supplies two.",
+   "source": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/"
+  }
+ ]
+}

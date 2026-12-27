@@ -1,0 +1,91 @@
+{
+ "kind": "flow",
+ "title": "Learning from its own games, in the simplest form",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Start a game",
+   "text": "The program plays both sides. Nobody tells it which moves are good.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Estimate",
+   "text": "The network looks at the position and gives White’s chance of winning. Suppose it says 0.50.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Make a move",
+   "text": "The program chooses its moves by such estimates, for the side whose turn it is.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Is the game over?",
+   "text": "Only the end of a game brings a real result.",
+   "next": [
+    {
+     "to": "e",
+     "label": "No"
+    },
+    {
+     "to": "f",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Learn from the next estimate",
+   "text": "Suppose the new position gets 0.60. With a step of 0.1, the earlier estimate is pulled toward it: 0.50 + 0.1 × (0.60 − 0.50) = 0.51.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Learn from the result",
+   "text": "Only the last position is compared with who really won. Over many games, that result works its way back to the opening.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Play another game?",
+   "text": "Tesauro’s strongest version trained for over a month on a workstation.",
+   "next": [
+    {
+     "to": "a",
+     "label": "Yes"
+    },
+    {
+     "to": "h",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Keep the network",
+   "text": "It can now judge positions. Nobody gave it the right moves."
+  }
+ ]
+}

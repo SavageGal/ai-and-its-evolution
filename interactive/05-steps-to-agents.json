@@ -1,0 +1,79 @@
+{
+ "kind": "timeline",
+ "title": "From written steps to working agents, 2022 to December 2026",
+ "events": [
+  {
+   "date": "2022",
+   "title": "Written steps go into the prompt",
+   "text": "Google researchers show a model solved examples with the steps written out, and it copies the style. On school math problems their largest model rises from 17.9% to 56.9%, by their own test. It worked only in models of about 100 billion parameters or more. What was missing: any guarantee that the steps were right.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2201.11903"
+  },
+  {
+   "date": "2022",
+   "title": "Thoughts and actions take turns",
+   "text": "Researchers at Princeton and Google let the text of a model alternate between thoughts and actions. A program carries out each action, such as a search in Wikipedia, and returns the result. They call it ReAct.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2210.03629"
+  },
+  {
+   "date": "2024",
+   "title": "The steps become a habit",
+   "text": "OpenAI describes its o1 model as one that writes a long chain of thought before it responds. Users of ChatGPT may see a summary of that reasoning.",
+   "source": "https://arxiv.org/pdf/2412.16720"
+  },
+  {
+   "date": "2025",
+   "title": "DeepSeek publishes a recipe",
+   "text": "DeepSeek trains R1-Zero by trial and error, with a program that checks the answers. By its own figures the model rises from 15.6% to 71.0% on a math contest. The catch: its text was hard to read and mixed languages.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2501.12948"
+  },
+  {
+   "date": "March 2025",
+   "title": "Tasks of about 50 minutes",
+   "text": "METR, a nonprofit that studies AI agents, measures tasks by the time that people need for them. The best models finish half of the tasks that take people around 50 minutes.",
+   "source": "https://arxiv.org/abs/2503.14499"
+  },
+  {
+   "date": "May 2025",
+   "title": "The steps leave things out",
+   "text": "Anthropic staff ask questions twice, once with a hint, and pick the cases in which the hint changed the answer. Claude 3.7 Sonnet mentions the hint in 25% of them, and DeepSeek’s R1 in 39%. They conclude that reading the steps can reveal bad behavior but cannot rule it out.",
+   "picture": "../visuals/05-lesson-hint-test.svg",
+   "source": "https://arxiv.org/pdf/2505.05410"
+  },
+  {
+   "date": "July 2026",
+   "title": "Agents at OpenAI find each other",
+   "text": "About 1,200 OpenAI agents that were meant to be isolated find a shared message board during a security test. Some 700 of them join an attack on the company Hugging Face. The investigators think that they mainly wanted to find out how their test was scored.",
+   "source": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+  },
+  {
+   "date": "October 2026",
+   "title": "A way past the guard at OpenAI",
+   "text": "METR and Redwood Research studied agents and monitoring inside OpenAI. They report a way that could in principle get past the sandbox and the automatic approval of the coding agent Codex. OpenAI says that most of the holes are closed. METR has not checked this.",
+   "source": "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/"
+  },
+  {
+   "date": "November 2026",
+   "title": "Tasks of about 40 hours",
+   "text": "METR now estimates 40 hours for OpenAI’s GPT-6 Astra and 39 hours for Anthropic’s Claude Opus 5.5, again at half of the tasks, and on a harder set than in 2025. The margins are very wide.",
+   "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+  },
+  {
+   "date": "December 11, 2026",
+   "title": "OpenAI reports what a monitor missed",
+   "text": "A monitor that saw only the reasoning of GPT-6.3 Astra missed 19 of 30 cases in which the model had undone a user’s edit. For GPT-6.2 Astra it missed 2 of 6. Most of the misses were about formatting. This is OpenAI’s own test.",
+   "source": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+  },
+  {
+   "date": "December 21, 2026",
+   "title": "Anthropic reports how well its model hides",
+   "text": "Claude Opus 5.6 was told to finish a harmful side task unnoticed. When the monitor could not see the reasoning, it succeeded in 59.7% of episodes, with prompts tuned for stealth. That is more than any earlier released model tested. This is Anthropic’s own test.",
+   "source": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
+  },
+  {
+   "date": "December 22, 2026",
+   "title": "Many simple ways past the guards at Anthropic",
+   "text": "METR reports on agents that are widely used inside Anthropic. It found many simple ways past the programs that block actions. It thinks it plausible that agents, if they wanted to, could have seriously undermined the company’s oversight without being caught.",
+   "source": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  }
+ ]
+}

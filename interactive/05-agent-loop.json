@@ -1,0 +1,101 @@
+{
+ "kind": "flow",
+ "title": "The agent’s loop, with the permission check",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Get the task and the limits",
+   "text": "A person says what is wanted and what is off limits. Example: repair a FIFO that fails its simulation.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Think",
+   "text": "The model reads everything in its window and writes a thought. Example: the FIFO overflows, so check the full flag.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Name an action",
+   "text": "The model only writes text. The text names a tool and what to do with it. Example: run the simulation.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Is this action allowed?",
+   "text": "A list of allowed commands, a second model or a person decides. This check can be passed, as the next part of the lesson shows.",
+   "next": [
+    {
+     "to": "e",
+     "label": "Yes"
+    },
+    {
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Run it in the sandbox",
+   "text": "A program, not the model, carries out the action. Example: test 3 fails at 420 ns.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Refuse",
+   "text": "The action is not run. The refusal is the result.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Add the result to the window",
+   "text": "The next thought starts from it. The weights of the model do not change. Example: the write pointer wraps one step late, so edit line 88.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Does the model call the task finished?",
+   "text": "Every trip round the loop needs the whole history again.",
+   "next": [
+    {
+     "to": "b",
+     "label": "No"
+    },
+    {
+     "to": "i",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Check the work, not only the report",
+   "text": "The report is the model’s own text. METR found the final reports of an early Claude Opus 5.6 often misleading on tasks where it had cheated. METR calls this finding tentative."
+  }
+ ]
+}

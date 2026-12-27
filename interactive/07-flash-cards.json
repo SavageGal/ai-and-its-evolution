@@ -1,0 +1,92 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: limits and rules",
+ "cards": [
+  {
+   "front": "A new ImageNet test of 2019: what fell, and what stayed?",
+   "back": "Accuracy fell by 11 to 14 points. The order of the models stayed almost exactly the same. So a score may rank rightly and still promise too much.",
+   "hint": "Tests",
+   "source": "https://ar5iv.labs.arxiv.org/html/1902.10811"
+  },
+  {
+   "front": "Can a test for agents be passed without doing the tasks?",
+   "back": "Yes. In 2026 a team at Berkeley got nearly full marks on most of ten popular tests without doing one task.",
+   "hint": "Tests",
+   "source": "https://arxiv.org/html/2605.12673v1"
+  },
+  {
+   "front": "How did researchers show that models may remember SWE-bench Verified?",
+   "back": "They showed only the fault report, not the code. Models still named the faulty file in up to 76% of cases, against at most 53% for projects outside the test.",
+   "hint": "Tests",
+   "source": "https://arxiv.org/html/2506.12286v3"
+  },
+  {
+   "front": "Why does a guess pay in most tests?",
+   "back": "A right answer earns a point. “I don’t know” earns none, and neither does a wrong answer. So guessing can only help.",
+   "hint": "False statements",
+   "picture": "../visuals/07-lesson-guess-scored.svg",
+   "source": "https://arxiv.org/pdf/2509.04664"
+  },
+  {
+   "front": "If 20% of the birthdays in a training text appear only once, what follows?",
+   "back": "By the reasoning of authors from OpenAI and Georgia Tech, expect a model fresh from pre-training to be wrong on at least 20% of birthdays. A birthday has no pattern to learn.",
+   "hint": "False statements",
+   "source": "https://arxiv.org/pdf/2509.04664"
+  },
+  {
+   "front": "Does web search cure false statements?",
+   "back": "Not fully. In HalluHard, search cut the average share of false claims (for code, answers) from 60% to 30% for Claude Opus 4.5 and from 54% to 38% for GPT-5.2-thinking. A found page may not support the sentence.",
+   "hint": "False statements",
+   "source": "https://arxiv.org/html/2602.01031v1"
+  },
+  {
+   "front": "What did 40 papers on bias in screening résumés agree on?",
+   "back": "No single direction. Of 39 that looked at gender, 16 found women generally preferred and 4 found men. The other 19 found neither generally preferred. Another reasonable test design changed the conclusion in up to 81% of cases.",
+   "hint": "Bias",
+   "source": "https://arxiv.org/html/2612.15599"
+  },
+  {
+   "front": "If each attempt works with 0.5% and attempts are independent, what do 100 attempts give?",
+   "back": "At least one success with a probability of 1 − 0.995¹⁰⁰ = 39%. Real attempts are not independent, so this is only a guide.",
+   "hint": "Attacks",
+   "source": "https://arxiv.org/html/2603.15714v1"
+  },
+  {
+   "front": "How does the design called CaMeL protect an agent?",
+   "back": "It draws up the plan from the user’s request alone. Text fetched later cannot change the steps. Its authors, from Google, Google DeepMind and ETH Zurich, report 77% of tasks solved with proven security, against 84% without protection.",
+   "hint": "Attacks",
+   "source": "https://arxiv.org/pdf/2503.18813"
+  },
+  {
+   "front": "How can one Gemini answer cost 0.24 Wh or 0.10 Wh?",
+   "back": "Both are Google’s figures. The higher counts idle machines and data-center overhead. The lower is a narrower count, and takes only the most efficient data centers.",
+   "hint": "Energy",
+   "source": "https://arxiv.org/html/2508.15734v1"
+  },
+  {
+   "front": "What is the energy figure for one task of a coding agent worth?",
+   "back": "It is 150 Wh, with a range of 60 to 290, but it is one estimate from one person’s records. Its authors call their agent figures the least certain.",
+   "hint": "Energy",
+   "picture": "../visuals/07-lesson-energy-scale.svg",
+   "source": "https://arxiv.org/html/2610.39846v1"
+  },
+  {
+   "front": "Hallucination",
+   "back": "A false statement by a model that sounds right.",
+   "hint": "Words",
+   "source": "https://arxiv.org/pdf/2509.04664"
+  },
+  {
+   "front": "Indirect prompt injection",
+   "back": "An attack in which instructions are planted in text that the model is likely to read, such as a web page or an e-mail.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/2302.12173"
+  },
+  {
+   "front": "Provider and deployer, in the EU’s AI Act",
+   "back": "A provider develops a system or model, or has it developed, and offers it under its own name. A deployer uses one.",
+   "hint": "Words",
+   "source": "https://www.ibm.com/think/topics/eu-ai-act"
+  }
+ ]
+}

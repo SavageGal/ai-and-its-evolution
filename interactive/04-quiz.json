@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself",
+ "questions": [
+  {
+   "question": "What did the translation program of 2014 do before each new word?",
+   "choices": [
+    "It looked only at the last source word",
+    "It scored every source word and took a weighted sum",
+    "It squeezed the sentence into a shorter vector"
+   ],
+   "answer": "It scored every source word and took a weighted sum",
+   "why": "It kept one vector for each source word. The network that gives the scores was trained along with everything else.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1409.0473"
+  },
+  {
+   "question": "In the example “chip fan it”, why does “it” take most from “chip”?",
+   "choices": [
+    "Its query fits the key of “chip” best",
+    "“Chip” is the first word",
+    "“Chip” has the largest value"
+   ],
+   "answer": "Its query fits the key of “chip” best",
+   "why": "The score is query times key: 4 for “chip”, 2 for “fan” and 3 for “it”. The value plays no part in the weights.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1706.03762"
+  },
+  {
+   "question": "What happens to the scores of later tokens when a transformer writes?",
+   "choices": [
+    "They are halved",
+    "They are kept for the next layer",
+    "They are set to minus infinity"
+   ],
+   "answer": "They are set to minus infinity",
+   "why": "The softmax function turns them into weights of 0, so the token cannot see what comes after it.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1706.03762"
+  },
+  {
+   "question": "A text becomes twice as long. What happens?",
+   "choices": [
+    "The cache doubles, and the pairs become four times as many",
+    "Both double",
+    "The cache becomes four times as large, and the pairs double"
+   ],
+   "answer": "The cache doubles, and the pairs become four times as many",
+   "why": "Each token adds the same piece to the cache, but it can be paired with every other token.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2205.14135"
+  },
+  {
+   "question": "Which part of the text does GPT have to guess?",
+   "choices": [
+    "15% of the tokens, at random",
+    "The first token of each sentence",
+    "Always the next token"
+   ],
+   "answer": "Always the next token",
+   "why": "Hiding 15% of the tokens at random is the way of BERT, which may look left and right.",
+   "source": "https://ar5iv.labs.arxiv.org/html/1810.04805"
+  },
+  {
+   "question": "What does the reward model of InstructGPT learn?",
+   "choices": [
+    "To write better answers than people",
+    "To predict which answer people choose",
+    "To find false statements"
+   ],
+   "answer": "To predict which answer people choose",
+   "why": "It learns people’s choices, not the truth. InstructGPT still invented facts.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2203.02155"
+  },
+  {
+   "question": "What is the network in a diffusion model asked for in training?",
+   "choices": [
+    "The noise in a noisy picture",
+    "A caption for the picture",
+    "The next pixel in the row"
+   ],
+   "answer": "The noise in a noisy picture",
+   "why": "In use, the program removes a little of the predicted noise and repeats this many times.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2006.11239"
+  },
+  {
+   "question": "Which of these came with weights, code and training data?",
+   "choices": [
+    "Llama 2",
+    "Pythia",
+    "gpt-oss"
+   ],
+   "answer": "Pythia",
+   "why": "For Llama 2 the training data were not released. The card of gpt-oss describes them only in outline.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2304.01373"
+  }
+ ]
+}

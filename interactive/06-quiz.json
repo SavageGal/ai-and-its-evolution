@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself",
+ "questions": [
+  {
+   "question": "Where does a synapse of ETANN’s kind add its product to the others?",
+   "choices": [
+    "In a digital adder",
+    "On a shared line, as a current",
+    "In the DRAM"
+   ],
+   "answer": "On a shared line, as a current",
+   "why": "Each synapse gives its product as a current, and currents on one line add up.",
+   "source": "https://archive.org/stream/DTIC_ADA259077/DTIC_ADA259077_djvu.txt"
+  },
+  {
+   "question": "What was the main change that CUDA brought in 2006?",
+   "choices": [
+    "Programmers could write C for the graphics chip",
+    "Graphics chips got Tensor Cores",
+    "Weights could stay in place"
+   ],
+   "answer": "Programmers could write C for the graphics chip",
+   "why": "Until 2007, one research group recalled, an algorithm had to be disguised as graphics operations. Tensor Cores came with the V100 in 2017.",
+   "source": "https://www.nvidia.com/content/pdf/fermi_white_papers/nvidiafermicomputearchitecturewhitepaper.pdf"
+  },
+  {
+   "question": "In the 2 × 2 array, why does the second number of each vector enter one clock late?",
+   "choices": [
+    "To save power",
+    "To give the weights time to load",
+    "To meet the sum that comes from the cell above"
+   ],
+   "answer": "To meet the sum that comes from the cell above",
+   "why": "The sum needs one clock to move down a row. In clock 2 the 6 meets the 5 from above: 5 + 6 × 3 = 23. The source shows the first TPU’s design; the numbers are the lesson’s own.",
+   "source": "https://arxiv.org/pdf/1704.04760"
+  },
+  {
+   "question": "Going from FP32 to BF16, what stays the same?",
+   "choices": [
+    "The number of mantissa bits",
+    "The number of exponent bits",
+    "The number of full adders"
+   ],
+   "answer": "The number of exponent bits",
+   "why": "Both have 8 exponent bits, so the range stays. The mantissa shrinks from 23 bits to 7.",
+   "source": "https://arxiv.org/html/2609.26829v1"
+  },
+  {
+   "question": "A program does 200 MACs for each byte. The chip needs 1,350 to be busy. What would help it most?",
+   "choices": [
+    "Faster memory",
+    "A faster clock",
+    "More multipliers"
+   ],
+   "answer": "Faster memory",
+   "why": "Memory is the lower ceiling here, so more arithmetic would only wait. In Google’s model, faster graphics memory would have about tripled the first TPU’s speed, averaged over six networks.",
+   "source": "https://arxiv.org/pdf/1704.04760"
+  },
+  {
+   "question": "A language model writes for one user. Each token needs every 8-bit weight once. How many operations does each byte supply?",
+   "choices": [
+    "About 632",
+    "About 1,350",
+    "Two"
+   ],
+   "answer": "Two",
+   "why": "Each weight is one byte and takes part in two operations, a multiplication and an addition. By Google’s figures, Ironwood needs about 632 for each byte to be busy.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2211.05102"
+  },
+  {
+   "question": "Rubin is listed with 35,000 and with 50,000 TFLOPS in 4 bits. What is the difference?",
+   "choices": [
+    "The larger figure is marked “sparse”",
+    "The larger figure is for two chips",
+    "The larger figure is for training"
+   ],
+   "answer": "The larger figure is marked “sparse”",
+   "why": "In general, sparse figures count on zeros that the chip can skip. Nvidia does not say there how many zeros the 50,000 assumes.",
+   "source": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/"
+  },
+  {
+   "question": "In a microcontroller, where do the weights stay while the network runs?",
+   "choices": [
+    "In the arena",
+    "In flash, as a constant array",
+    "In a file on a memory card"
+   ],
+   "answer": "In flash, as a constant array",
+   "why": "The arena in SRAM holds only what is temporary. The model is compiled into the program and needs no unpacking.",
+   "source": "https://ar5iv.labs.arxiv.org/html/2010.08678"
+  }
+ ]
+}

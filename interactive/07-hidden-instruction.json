@@ -1,0 +1,55 @@
+{
+ "kind": "diagram",
+ "title": "How a hidden instruction reaches an agent",
+ "picture": "../visuals/07-lesson-hidden-instruction.svg",
+ "parts": [
+  {
+   "x": 14.4,
+   "y": 15.4,
+   "name": "Your request",
+   "text": "You ask the agent to sum up your inbox. This is the only order that you give."
+  },
+  {
+   "x": 14.4,
+   "y": 46.0,
+   "name": "E-mail from a stranger",
+   "text": "Attackers put their text where the model is likely to read it. Here it is enough to write to you."
+  },
+  {
+   "x": 31.4,
+   "y": 84.4,
+   "name": "Hidden line",
+   "text": "The sentence is Anthropic’s own example of an attack. Here it is pink so that you can see it. A real one can be invisible to you and still be read by the model."
+  },
+  {
+   "x": 45.6,
+   "y": 33.7,
+   "name": "One stream of tokens",
+   "text": "Your order, the e-mail and the attacker’s sentence arrive in the same row. A good circuit keeps commands and data apart. Here no separate line tells the model which tokens are orders."
+  },
+  {
+   "x": 71.1,
+   "y": 27.0,
+   "name": "The model",
+   "text": "It may take the hidden sentence for an order. It does not always do so: in a public contest, between 0.5% and 8.5% of attempts worked, depending on the model."
+  },
+  {
+   "x": 59.4,
+   "y": 82.5,
+   "name": "Private messages",
+   "text": "The agent can read them, because it needs them for its task. The attacker cannot. The attack uses the agent’s access."
+  },
+  {
+   "x": 95.1,
+   "y": 50.8,
+   "name": "Send",
+   "text": "The agent can act for you, so it can also act for the attacker. Anthropic names three conditions: text from strangers, access to private data and the power to act. An agent with all three could be open to this, the company says."
+  },
+  {
+   "x": 88.6,
+   "y": 15.4,
+   "name": "The reply you see",
+   "text": "It can look normal. In the contest, an attack counted only if it did harm and stayed hidden from the user."
+  }
+ ]
+}

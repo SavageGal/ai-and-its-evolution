@@ -1,0 +1,86 @@
+{
+ "kind": "flow",
+ "title": "From text predictor to assistant",
+ "steps": [
+  {
+   "id": "a",
+   "title": "A text predictor",
+   "text": "It has learned to continue text, for example web pages. Following an instruction is a different goal.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "People write good answers",
+   "text": "The model imitates them. InstructGPT used about 13,000 prompts for this.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "People compare answers",
+   "text": "The model gives several answers to a prompt, and people rank them.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "How does the ranking reach the model?",
+   "text": "Two methods. OpenAI published the recipe of InstructGPT in 2022. The direct one is from 2023.",
+   "next": [
+    {
+     "to": "e",
+     "label": "Through a reward model"
+    },
+    {
+     "to": "g",
+     "label": "Directly"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Train a reward model",
+   "text": "A second network learns to predict which answer people choose. InstructGPT used 33,000 prompts here.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Practice for reward",
+   "text": "The model answers, and the reward model’s score is its reward. This is reinforcement learning, with 31,000 prompts. Push too hard, and the text gets worse again, as OpenAI saw with summaries.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Train on the comparisons",
+   "text": "Direct preference optimization needs no reward model and no reinforcement learning.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "An assistant, with limits",
+   "text": "InstructGPT learned the wishes of a small group, mostly raters and researchers. It is not a truth machine: it still invented facts."
+  }
+ ]
+}

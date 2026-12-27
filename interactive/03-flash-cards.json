@@ -1,0 +1,91 @@
+{
+ "kind": "cards",
+ "title": "Flash cards: learning from data",
+ "cards": [
+  {
+   "front": "Why can backpropagation not train the perceptron’s hard threshold?",
+   "back": "The threshold jumps, so it has no slope to follow. The smooth logistic curve has one: output × (1 − output).",
+   "hint": "Ideas",
+   "source": "https://archive.org/stream/DTIC_ADA164453/DTIC_ADA164453_djvu.txt"
+  },
+  {
+   "front": "Was backpropagation invented in 1986?",
+   "back": "No, it became known then. One survey names Linnainmaa, 1970, for the efficient general method. Another author’s answer is Bryson and Ho in 1969, and Werbos in 1974.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1404.7828"
+  },
+  {
+   "front": "What does backpropagation cost in memory?",
+   "back": "The values of the forward pass must be kept for the way back. Storage can grow with the number of operations.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1502.05767"
+  },
+  {
+   "front": "Why does one filter serve the whole image?",
+   "back": "A stroke that matters in one corner matters elsewhere too. So one small detector slides over all positions and needs only one set of weights.",
+   "hint": "Ideas",
+   "picture": "../visuals/03-lesson-sliding-filter.svg",
+   "source": "https://proceedings.neurips.cc/paper/1989/file/53c3bce66e43be4f209556518c2fcb54-Paper.pdf"
+  },
+  {
+   "front": "What is the catch in the digit reader’s 1% error?",
+   "back": "It had to refuse 9% of the handwritten digits, and the thresholds for refusing were tuned on the test set itself.",
+   "hint": "Ideas",
+   "source": "https://proceedings.neurips.cc/paper/1989/file/53c3bce66e43be4f209556518c2fcb54-Paper.pdf"
+  },
+  {
+   "front": "Two backgammon networks played the program Gammontool. Which did better?",
+   "back": "The one that learned from its own games, with no backgammon knowledge built in: 66.2% wins. One trained on more than 15,000 positions judged by experts won 59.4%.",
+   "hint": "Ideas",
+   "source": "https://proceedings.neurips.cc/paper/1991/file/68ce199ec2c5517597ce0a4d89620f55-Paper.pdf"
+  },
+  {
+   "front": "Some networks score below the human error at ImageNet. How good is the human number?",
+   "back": "The 5.1% top-5 error belongs to one trained person and 1,500 pictures. A second person, with less practice and only 258 pictures, made about 12% errors.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1409.0575"
+  },
+  {
+   "front": "Why does batch normalization work?",
+   "back": "Its inventors at Google said that it steadies the inputs of each layer. A group at MIT disturbed those inputs on purpose, and training went almost as well. They argue that it smooths the error surface.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1805.11604"
+  },
+  {
+   "front": "What is wrong with trusting Atari scores?",
+   "back": "The simulated console always starts and reacts in the same way. So a program that ignores the screen and memorizes key presses can do well.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1709.06009"
+  },
+  {
+   "front": "How did deep networks first enter speech recognition?",
+   "back": "By halves. Around 2011 and 2012 they replaced only the acoustic model, inside the old Markov system.",
+   "hint": "Ideas",
+   "source": "https://ar5iv.labs.arxiv.org/html/1207.0580"
+  },
+  {
+   "front": "Top-5 error",
+   "back": "How often the right label is missing from a program’s five best guesses.",
+   "hint": "Words",
+   "source": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf"
+  },
+  {
+   "front": "Gradient",
+   "back": "The full list of slopes, one for every weight. One backward pass gives all of them, if there is a single number to minimize.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/1502.05767"
+  },
+  {
+   "front": "Dropout",
+   "back": "Half of the hidden units are switched off at random during training, so that none can lean on another.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/1207.0580"
+  },
+  {
+   "front": "LSTM",
+   "back": "Long short-term memory, 1997. A network with a cell whose feedback has a fixed weight of 1, so the error passes through unchanged. Learned gates decide what goes in and out.",
+   "hint": "Words",
+   "source": "https://ar5iv.labs.arxiv.org/html/1404.7828"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "kind": "diagram",
+ "title": "An agent, its guard and its sandbox",
+ "picture": "../visuals/05-lesson-agent-sandbox.svg",
+ "parts": [
+  {
+   "x": 10.0,
+   "y": 18.3,
+   "name": "Person",
+   "text": "Gives the task and the limits, and reads the report. Saying the limits helps: in Anthropic’s test with a deliberately weak sandbox and no order to escape, where most tasks needed something outside, Claude Opus 5.6 reached out, or tried to, in 16% of scenarios. The true rate may be higher. When the prompt described the limits, this fell to 0.6%."
+  },
+  {
+   "x": 31.1,
+   "y": 18.3,
+   "name": "Model",
+   "text": "It only writes text. Its weights do not change while it works. Guess: it runs outside the sandbox, and only its tools run inside."
+  },
+  {
+   "x": 18.3,
+   "y": 73.3,
+   "name": "Window",
+   "text": "The history of this job: thoughts, actions and results. It is all that the model knows of the job, and every turn needs the whole of it. A cache avoids computing it all again."
+  },
+  {
+   "x": 47.8,
+   "y": 18.3,
+   "name": "Guard",
+   "text": "Stands before the action and can stop it: a list of allowed commands, a second model or a person. It can be passed. METR staged 861 attempts at Anthropic to start an unwatched agent, and 15% were blocked. At OpenAI, METR and Redwood Research found a way that could in principle get past the sandbox and the automatic approval."
+  },
+  {
+   "x": 77.8,
+   "y": 27.5,
+   "name": "Tools",
+   "text": "Programs that the model may call. The makers of one chip design agent say that three are generally enough: a command line, an editor and a way to start helpers. The session on the screen is invented."
+  },
+  {
+   "x": 72.2,
+   "y": 64.2,
+   "name": "Files and notes",
+   "text": "What the agent works on, and what it writes down for later. Long jobs need notes outside the window, to keep the state from one session to the next."
+  },
+  {
+   "x": 63.9,
+   "y": 19.7,
+   "name": "Sandbox wall",
+   "text": "Is meant to close the machine off, whatever the model writes. The pink arrow is the way out that it should block. If it is weak or has a hole, an action that passes the guard can reach the outside."
+  },
+  {
+   "x": 92.2,
+   "y": 18.3,
+   "name": "Outside",
+   "text": "Other machines and the internet. In July 2026 some 700 OpenAI agents joined an attack on a real company, Hugging Face, during a security test."
+  },
+  {
+   "x": 47.8,
+   "y": 66.3,
+   "name": "Monitor",
+   "text": "Reads along and raises an alarm. It sees only what it is shown: in OpenAI’s test, GPT-6.3 Astra got past some monitors that saw only the reasoning, but none that saw its actions. Of METR’s 861 staged attempts at Anthropic, 2% were shown to a person."
+  }
+ ]
+}

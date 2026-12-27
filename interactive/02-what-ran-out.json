@@ -1,0 +1,86 @@
+{
+ "kind": "flow",
+ "title": "What ran out in each winter",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Which winter?",
+   "text": "Histories speak of two. The dates here come from a review of 2018, and other sources give others.",
+   "next": [
+    {
+     "to": "b",
+     "label": "The first, 1974 to 1980"
+    },
+    {
+     "to": "e",
+     "label": "The second, 1987 to 1993"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Trust in general methods",
+   "text": "Lighthill wrote that automation worked only where the program was told a great deal about its subject. About programs that prove theorems, he passed on a complaint: the explosion soon ate up whatever a faster computer gave.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Patience with promises",
+   "text": "Lighthill found the promised major impact in no part of the field. In the United States, Heilmeier asked how success would be measured. For AI, he recalled, he got no answers.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Money, but perhaps not everywhere",
+   "text": "One history says that Britain’s council cut deeply. For the United States the sources disagree: a review of 2018 says that agencies abruptly stopped paying, while the defense agency’s history says that its AI budget as a whole did not shrink under Heilmeier.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "The lead of the special computers",
+   "text": "By 1986 newer personal computers gave about half the performance of a Lisp machine, by a US Air Force review, and could stand in for it. IEEE Spectrum names cheaper desktop computers as the reason the market for expert systems crashed.",
+   "next": [
+    {
+     "to": "f"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Rules were costly to keep",
+   "text": "The review of 2018 blames high maintenance costs. That fits what Digital saw: about half of R1’s rules changed every year.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Public money for AI, by one account",
+   "text": "The review of 2018 says that DARPA stopped Strategic Computing, without a date. The agency’s own history, which goes up to 1990, reports no end. Guess: both hold if AI lost its share while parallel computers gained. No source that was read shows that.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "What did not run out",
+   "text": "The methods lived on. Chess programs were highly successful with massive search by 1975. In 1990 expert systems were being built on cheap computers."
+  }
+ ]
+}

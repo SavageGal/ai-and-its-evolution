@@ -1,0 +1,74 @@
+{
+ "kind": "timeline",
+ "title": "From fixed wiring to learned weights, 1943 to 1969",
+ "events": [
+  {
+   "date": "1943",
+   "title": "A nerve cell becomes a logic gate",
+   "text": "Warren McCulloch and Walter Pitts reduce the nerve cell to an on-off element. It fires when a set number of its inputs are active together, and an inhibitory input is a veto. That is enough for logic, as the picture shows. But one of the paper’s assumptions is that the wiring never changes. Rosenblatt later pointed out that its memory is lost once all activity stops. Also missing: a rule that says what to change after a mistake.",
+   "picture": "../visuals/01-lesson-cell-gates.svg",
+   "source": "https://archive.org/stream/a-logical-calculus-of-ideas-immanent-in-nervous-activity/A%20Logical%20Calculus%20of%20Ideas%20Immanent%20in%20Nervous%20Activity_djvu.txt"
+  },
+  {
+   "date": "1950",
+   "title": "Turing asks for a child, not an adult",
+   "text": "Alan Turing thinks that the hard part of an intelligent machine is its program. By his own estimate, some sixty people might write it in fifty years, if nothing had to be thrown away. His shortcut is to program the mind of a child and then educate it. An action should become less likely after a punishment signal and more likely after a reward.",
+   "source": "https://archive.org/stream/MIND--COMPUTING-MACHINERY-AND-INTELLIGENCE/MIND_djvu.txt"
+  },
+  {
+   "date": "August 1955",
+   "title": "A proposal for a summer at Dartmouth",
+   "text": "John McCarthy, Marvin Minsky, Nathaniel Rochester and Claude Shannon ask the Rockefeller Foundation for $13,500. Ten people are to work for two months in the summer of 1956. They call it a conjecture that every feature of intelligence, learning included, can be described so exactly that a machine can imitate it. They hope to move at least one of the problems well forward.",
+   "source": "https://archive.computerhistory.org/resources/access/text/2023/06/102720392-05-01-acc.pdf"
+  },
+  {
+   "date": "1955 to 1956",
+   "title": "A checkers program tunes its own formula",
+   "text": "Arthur Samuel’s program looks a few moves ahead and scores each position with a weighted sum of features of the board. The version that learns is ready in 1955 and is shown on television in 1956. In one of its two ways of learning, the program changes its weights so that its own score comes closer to the score from a deeper look ahead. The trap: a formula that gives every position the same score agrees with itself and is useless. Samuel kept one weight fixed against this, which was not a full cure.",
+   "source": "https://archive.org/stream/rlbook2018/RLbook2018_djvu.txt"
+  },
+  {
+   "date": "1958",
+   "title": "The headline runs ahead",
+   "text": "Frank Rosenblatt and the Navy’s research office present the perceptron. The New York Times writes that the Navy expects a machine that can “walk, talk, see, write, reproduce itself, and be conscious of its existence”. These words come from a later paper that quotes them, because the newspaper’s own page could not be opened.",
+   "source": "https://arxiv.org/pdf/2104.12871"
+  },
+  {
+   "date": "1960",
+   "title": "The Mark I keeps its weights in potentiometers",
+   "text": "The operators’ manual of the Mark I perceptron is dated 1960. The machine was built at the Cornell Aeronautical Laboratory in Buffalo in a program paid for by the US Office of Naval Research. Its weights are potentiometers, and motors turn them. Each correction moves a shaft by a step, so the machine itself adjusts what a person had to choose in 1943.",
+   "picture": "../visuals/01-lesson-motor-weight.svg",
+   "source": "https://archive.org/stream/DTIC_AD0256582/DTIC_AD0256582_djvu.txt"
+  },
+  {
+   "date": "1961",
+   "title": "The inventor lists the limits himself",
+   "text": "Rosenblatt’s technical report says that elementary perceptrons may need too many units and too much training. One trained on shapes in the upper half of the picture does not know similar shapes in the lower half. He calls the motors and the patch panel “intolerable solutions for very large systems” and expects microelectronics to supply cheaper parts.",
+   "source": "https://archive.org/stream/DTIC_AD0256582/DTIC_AD0256582_djvu.txt"
+  },
+  {
+   "date": "April 1962",
+   "title": "A very short proof that learning ends",
+   "text": "Albert Novikoff of the Stanford Research Institute gives a talk with a very short proof. If some set of weights solves a task, the learning rule finds a solution after a finite number of corrections. Rosenblatt had published the theorem, and admitted that his first proof was not rigorous. The limit: the proof promises nothing if the units cannot express the answer.",
+   "source": "https://archive.org/stream/DTIC_AD0298258/DTIC_AD0298258_djvu.txt"
+  },
+  {
+   "date": "April 1963",
+   "title": "Two Navy offices step back",
+   "text": "A US government memo is about using perceptrons to read aerial photographs. It says that two Navy offices could no longer support that work, because no hardware was in sight. The same memo says that specialists at both offices still thought it the most promising line in its field.",
+   "source": "https://archive.org/stream/cia-readingroom-document-cia-rdp78b04770a002300030035-7/cia-rdp78b04770a002300030035-7_djvu.txt"
+  },
+  {
+   "date": "1967",
+   "title": "How much must one unit see?",
+   "text": "Marvin Minsky and Seymour Papert report most of their results so far, with the full book to follow. They ask how many points of a picture a single unit must look at. For some questions that look easy, the answer is a great many, or all of them.",
+   "source": "https://archive.org/stream/DTIC_ADA078863/DTIC_ADA078863_djvu.txt"
+  },
+  {
+   "date": "1969",
+   "title": "The book Perceptrons",
+   "text": "The book gives an opinion about networks with more trained layers: that the extension “is sterile”. It also calls confirming or rejecting this “an important research problem”. Both quotations come from a report of 1985, because the text of the book could not be opened. A guess: two things were missing, a dependable way to train more than one layer, and hardware in which very many weights could be made and wired cheaply.",
+   "source": "https://archive.org/stream/DTIC_ADA164453/DTIC_ADA164453_djvu.txt"
+  }
+ ]
+}

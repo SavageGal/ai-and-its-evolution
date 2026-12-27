@@ -1,0 +1,94 @@
+{
+ "kind": "quiz",
+ "title": "Check yourself",
+ "questions": [
+  {
+   "question": "A program looks at every branch of a chess game. Its computer becomes 1,000 times faster. What does that buy in the same time?",
+   "choices": [
+    "About 1,000 more moves for each side",
+    "About one more move for each side",
+    "A search to the end of the game"
+   ],
+   "answer": "About one more move for each side",
+   "why": "One more move by each side multiplies the work by about 900.",
+   "source": "https://archive.computerhistory.org/projects/chess/related_materials/text/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon/2-0%20and%202-1.Programming_a_computer_for_playing_chess.shannon.062303002.pdf"
+  },
+  {
+   "question": "What did the General Problem Solver use to choose its next step?",
+   "choices": [
+    "The difference between the present state and the goal",
+    "The number of legal moves",
+    "The step that worked last time"
+   ],
+   "answer": "The difference between the present state and the goal",
+   "why": "It looked for an operator that reduces the difference.",
+   "source": "https://archive.org/stream/bitsavers_randiplP15roblemSolvingProgramFeb59_1757450/P-1584_Report_On_A_General_Problem-Solving_Program_Feb59_djvu.txt"
+  },
+  {
+   "question": "A general rule and a special rule both fit the newest fact, and neither has run on it. Which one does OPS5 prefer?",
+   "choices": [
+    "The general rule",
+    "The rule that was written first",
+    "The special rule"
+   ],
+   "answer": "The special rule",
+   "why": "It prefers rules with narrower conditions. So an author can add a special case without touching the general rule.",
+   "source": "https://archive.org/stream/DTIC_ADA106558/DTIC_ADA106558_djvu.txt"
+  },
+  {
+   "question": "A condition of one of MYCIN’s rules is not known, and it is not a laboratory result. What does MYCIN do first?",
+   "choices": [
+    "It drops the rule",
+    "It makes finding the condition a new goal",
+    "It asks the user at once"
+   ],
+   "answer": "It makes finding the condition a new goal",
+   "why": "It asks the user when no rule can settle the matter. For laboratory results it asks first.",
+   "source": "https://archive.org/stream/DTIC_ADA019641/DTIC_ADA019641_djvu.txt"
+  },
+  {
+   "question": "Why did R1’s time not grow with the size of a tree?",
+   "choices": [
+    "It followed one path, with one exception",
+    "It had only a few rules",
+    "It ran on a Lisp machine"
+   ],
+   "answer": "It followed one path, with one exception",
+   "why": "Its conditions held enough knowledge to be right at each step. The exception was the placing of modules on one of the buses.",
+   "source": "https://cdn.aaai.org/AAAI/1980/AAAI80-076.pdf"
+  },
+  {
+   "question": "What does the type beside each pointer make possible?",
+   "choices": [
+    "Addresses of more than 24 bits",
+    "Lists without any pointers",
+    "An “add” that refuses what is not a number"
+   ],
+   "answer": "An “add” that refuses what is not a number",
+   "why": "The basic operations all check types.",
+   "source": "https://archive.org/stream/DTIC_ADA062178/DTIC_ADA062178_djvu.txt"
+  },
+  {
+   "question": "What did the paper of 1987 report about R1’s rules?",
+   "choices": [
+    "About half of them changed every year",
+    "They had not changed since 1980",
+    "Most of them were never used"
+   ],
+   "answer": "About half of them changed every year",
+   "why": "That is the hidden cost: someone has to keep the knowledge up to date.",
+   "source": "https://cdn.aaai.org/AAAI/1987/AAAI87-148.pdf"
+  },
+  {
+   "question": "What do the sources say about AI money at the US defense agency in the 1970s?",
+   "choices": [
+    "All agree that it grew",
+    "All agree that it stopped",
+    "They disagree"
+   ],
+   "answer": "They disagree",
+   "why": "The agency’s history says that its AI budget as a whole did not shrink under Heilmeier. A review of 2018 says that this agency and others abruptly stopped paying.",
+   "source": "https://archive.org/stream/DTIC_ADA239925/DTIC_ADA239925_djvu.txt"
+  }
+ ]
+}

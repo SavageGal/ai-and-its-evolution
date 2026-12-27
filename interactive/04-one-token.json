@@ -1,0 +1,101 @@
+{
+ "kind": "flow",
+ "title": "One token through a transformer",
+ "steps": [
+  {
+   "id": "a",
+   "title": "Cut the text",
+   "text": "Text is split into tokens: whole common words and pieces of rare ones. The word “lower” may become low + er.",
+   "next": [
+    {
+     "to": "b"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Look up the numbers",
+   "text": "Each token is swapped for 512 learned numbers. Attention by itself ignores order, so a code for the position is added.",
+   "next": [
+    {
+     "to": "c"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "Attend",
+   "text": "The token asks with its query, compares it with the keys, and collects the values. When writing, later tokens are blocked. Eight heads do this side by side, each with its own learned projections.",
+   "next": [
+    {
+     "to": "d"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "Think alone",
+   "text": "A small two-layer network handles each position by itself. This part and the attention each have a bypass and a layer normalization.",
+   "next": [
+    {
+     "to": "e"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "Is there another layer?",
+   "text": "The base model has six in a row.",
+   "next": [
+    {
+     "to": "c",
+     "label": "Yes"
+    },
+    {
+     "to": "f",
+     "label": "No"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "Give the odds",
+   "text": "The last vector becomes a probability for every possible next token.",
+   "next": [
+    {
+     "to": "g"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "Choose one and append it",
+   "text": "The text is now one token longer.",
+   "next": [
+    {
+     "to": "h"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "Is the text finished?",
+   "text": "If not, the new token goes the same way.",
+   "next": [
+    {
+     "to": "b",
+     "label": "No"
+    },
+    {
+     "to": "i",
+     "label": "Yes"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "Stop",
+   "text": "Each token of the answer took its own trip through all the layers, one token after the other."
+  }
+ ]
+}
