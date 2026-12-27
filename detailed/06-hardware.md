@@ -313,7 +313,7 @@ All speeds are makers' claims for one chip, as theoretical peaks. "Chip" here me
 - *Power is missing.* Only Microsoft's source gives a limit for the chip:
   [750 W](https://arxiv.org/html/2608.24664v1).
 - *Peak is not speed.* Testing matrix products, Microsoft reached
-  [up to 96 per cent of the test system's FP8 peak](https://arxiv.org/html/2608.24664v1) when arithmetic was the limit, and up to 56 per cent of the ceiling when memory was.
+  [up to 96 per cent of the test system's FP8 peak](https://arxiv.org/html/2608.24664v1) when arithmetic was the limit, and up to 56 per cent when memory was.
 
 Every chip with an entry needs more than 500 operations for each byte. Writing for one user with 8-bit weights supplies two.
 
